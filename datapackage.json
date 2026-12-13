@@ -1,0 +1,1208 @@
+{
+ "name": "deal-cost-index",
+ "title": "Deal Cost Index: professional fees on US transactions",
+ "version": "2026.12.2",
+ "description": "Fees paid to financial advisors, fairness-opinion providers, underwriters, placement agents, restructuring professionals and virtual data room vendors on US transactions, compiled from 2023\u20132026 SEC and court filings, published surveys and vendor price lists. Every row keeps a link to its source. It measures professional fees, not purchase prices, valuation multiples or financing costs.",
+ "homepage": "https://dealcostindex.com/",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "path": "https://creativecommons.org/licenses/by/4.0/",
+   "title": "Creative Commons Attribution 4.0"
+  }
+ ],
+ "contributors": [
+  {
+   "title": "Deal Cost Index",
+   "role": "publisher",
+   "path": "https://dealcostindex.com/"
+  }
+ ],
+ "created": "2026-12-13",
+ "resources": [
+  {
+   "name": "ma_advisor_fees",
+   "path": "data/ma_advisor_fees.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "description": "Financial advisor fees disclosed in US merger proxies (DEFM14A) and tender-offer statements (SC 14D9), 2023\u20132026. Quote is the sentence stating the fee. Contingent fee is the part payable only if the deal closes, kept only where the quote states it or states the total and the other part.",
+   "rows": 819,
+   "sources": [
+    {
+     "title": "Deal Cost Index",
+     "path": "https://dealcostindex.com/ma-advisor-fees.html"
+    }
+   ],
+   "schema": {
+    "fields": [
+     {
+      "name": "target",
+      "type": "string"
+     },
+     {
+      "name": "acquirer",
+      "type": "string"
+     },
+     {
+      "name": "filed",
+      "type": "string"
+     },
+     {
+      "name": "form",
+      "type": "string"
+     },
+     {
+      "name": "industry",
+      "type": "string"
+     },
+     {
+      "name": "deal_value_usd",
+      "type": "string"
+     },
+     {
+      "name": "deal_value_basis",
+      "type": "string"
+     },
+     {
+      "name": "advisor",
+      "type": "string"
+     },
+     {
+      "name": "client",
+      "type": "string"
+     },
+     {
+      "name": "tier",
+      "type": "string"
+     },
+     {
+      "name": "total_fee_usd",
+      "type": "string"
+     },
+     {
+      "name": "opinion_fee_usd",
+      "type": "string"
+     },
+     {
+      "name": "contingent_fee_usd",
+      "type": "string"
+     },
+     {
+      "name": "contingent_share_of_fee",
+      "type": "string"
+     },
+     {
+      "name": "fee_pct_of_value",
+      "type": "string"
+     },
+     {
+      "name": "spac_or_flagged",
+      "type": "string"
+     },
+     {
+      "name": "quote",
+      "type": "string"
+     },
+     {
+      "name": "source_url",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "annual_audit_fees",
+   "path": "data/annual_audit_fees.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "description": "Audit fees billed by each company's independent accountant, one row per company and fiscal year (2022\u20132025), from the fee tables in its proxy statements (DEF 14A), with that calendar year's revenue from the company's XBRL filings. Where two proxies report the same year, the later one is used. Total is given only where the four fee categories add up to the printed total.",
+   "rows": 9498,
+   "sources": [
+    {
+     "title": "Deal Cost Index",
+     "path": "https://dealcostindex.com/"
+    }
+   ],
+   "schema": {
+    "fields": [
+     {
+      "name": "company",
+      "type": "string"
+     },
+     {
+      "name": "cik",
+      "type": "string"
+     },
+     {
+      "name": "fiscal_year",
+      "type": "string"
+     },
+     {
+      "name": "auditor",
+      "type": "string"
+     },
+     {
+      "name": "auditor_tier",
+      "type": "string"
+     },
+     {
+      "name": "audit_fee_usd",
+      "type": "string"
+     },
+     {
+      "name": "total_fees_usd",
+      "type": "string"
+     },
+     {
+      "name": "revenue_usd",
+      "type": "string"
+     },
+     {
+      "name": "industry",
+      "type": "string"
+     },
+     {
+      "name": "proxy_filed",
+      "type": "string"
+     },
+     {
+      "name": "source_url",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "ma_transaction_expenses",
+   "path": "data/ma_transaction_expenses.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "description": "Estimated fees and expenses of US mergers as itemized in the merger proxy (DEFM14A), 2023\u20132026: financial advisory, legal, accounting, printing and solicitation, filing fees and other. Kept only where the items add up to the stated total. Where the proxy combines legal and accounting fees in one line, they stay combined.",
+   "rows": 41,
+   "sources": [
+    {
+     "title": "Deal Cost Index",
+     "path": "https://dealcostindex.com/"
+    }
+   ],
+   "schema": {
+    "fields": [
+     {
+      "name": "company",
+      "type": "string"
+     },
+     {
+      "name": "filed",
+      "type": "string"
+     },
+     {
+      "name": "industry",
+      "type": "string"
+     },
+     {
+      "name": "deal_value_usd",
+      "type": "string"
+     },
+     {
+      "name": "total_usd",
+      "type": "string"
+     },
+     {
+      "name": "financial_advisory_usd",
+      "type": "string"
+     },
+     {
+      "name": "legal_and_accounting_combined_usd",
+      "type": "string"
+     },
+     {
+      "name": "legal_usd",
+      "type": "string"
+     },
+     {
+      "name": "accounting_usd",
+      "type": "string"
+     },
+     {
+      "name": "printing_and_solicitation_usd",
+      "type": "string"
+     },
+     {
+      "name": "filing_fees_usd",
+      "type": "string"
+     },
+     {
+      "name": "other_usd",
+      "type": "string"
+     },
+     {
+      "name": "company_counsel",
+      "type": "string"
+     },
+     {
+      "name": "items_as_printed",
+      "type": "string"
+     },
+     {
+      "name": "source_url",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "law_firm_engagements",
+   "path": "data/law_firm_engagements.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "description": "Every appearance of a law firm in the IPO, M&A and Chapter 11 records: the role, the company or case, the date and size, and an amount only where one is disclosed (the IPO issuer's estimated legal expenses; the partner hourly rate range in a Chapter 11 retention application). M&A filings name counsel but do not disclose counsel fees.",
+   "rows": 1265,
+   "sources": [
+    {
+     "title": "Deal Cost Index",
+     "path": "https://dealcostindex.com/"
+    }
+   ],
+   "schema": {
+    "fields": [
+     {
+      "name": "law_firm",
+      "type": "string"
+     },
+     {
+      "name": "tier",
+      "type": "string"
+     },
+     {
+      "name": "role",
+      "type": "string"
+     },
+     {
+      "name": "company_or_case",
+      "type": "string"
+     },
+     {
+      "name": "date",
+      "type": "string"
+     },
+     {
+      "name": "size_usd",
+      "type": "string"
+     },
+     {
+      "name": "size_basis",
+      "type": "string"
+     },
+     {
+      "name": "legal_expenses_usd",
+      "type": "string"
+     },
+     {
+      "name": "partner_rate_low_usd",
+      "type": "string"
+     },
+     {
+      "name": "partner_rate_high_usd",
+      "type": "string"
+     },
+     {
+      "name": "industry",
+      "type": "string"
+     },
+     {
+      "name": "source_url",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "ipo_costs",
+   "path": "data/ipo_costs.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "description": "US operating-company IPOs priced 2023\u20132026: underwriting spread from the final prospectus and itemized offering expenses from the last S-1/F-1 before pricing.",
+   "rows": 502,
+   "sources": [
+    {
+     "title": "Deal Cost Index",
+     "path": "https://dealcostindex.com/ipo-costs.html"
+    }
+   ],
+   "schema": {
+    "fields": [
+     {
+      "name": "company",
+      "type": "string"
+     },
+     {
+      "name": "filed",
+      "type": "string"
+     },
+     {
+      "name": "exchange",
+      "type": "string"
+     },
+     {
+      "name": "industry",
+      "type": "string"
+     },
+     {
+      "name": "gross_proceeds_usd",
+      "type": "string"
+     },
+     {
+      "name": "spread_pct",
+      "type": "string"
+     },
+     {
+      "name": "legal_usd",
+      "type": "string"
+     },
+     {
+      "name": "accounting_usd",
+      "type": "string"
+     },
+     {
+      "name": "printing_usd",
+      "type": "string"
+     },
+     {
+      "name": "listing_fee_usd",
+      "type": "string"
+     },
+     {
+      "name": "total_expenses_usd",
+      "type": "string"
+     },
+     {
+      "name": "auditor",
+      "type": "string"
+     },
+     {
+      "name": "issuer_counsel",
+      "type": "string"
+     },
+     {
+      "name": "underwriter_counsel",
+      "type": "string"
+     },
+     {
+      "name": "underwriters",
+      "type": "string"
+     },
+     {
+      "name": "prospectus_url",
+      "type": "string"
+     },
+     {
+      "name": "expenses_source_url",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "placement_fees_by_segment",
+   "path": "data/placement_fees_by_segment.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "description": "Placement agent commissions plus finders' fees as a % of amount sold, SEC Form D 2023Q1\u20132026Q2. '*' means all values. Percentiles only where 5+ raises paid a fee.",
+   "rows": 259,
+   "sources": [
+    {
+     "title": "Deal Cost Index",
+     "path": "https://dealcostindex.com/capital-raise-fees.html"
+    }
+   ],
+   "schema": {
+    "fields": [
+     {
+      "name": "amount_band",
+      "type": "string"
+     },
+     {
+      "name": "security",
+      "type": "string"
+     },
+     {
+      "name": "industry",
+      "type": "string"
+     },
+     {
+      "name": "raises",
+      "type": "string"
+     },
+     {
+      "name": "raises_with_fee",
+      "type": "string"
+     },
+     {
+      "name": "fee_pct_p25",
+      "type": "string"
+     },
+     {
+      "name": "fee_pct_median",
+      "type": "string"
+     },
+     {
+      "name": "fee_pct_p75",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "placement_agents",
+   "path": "data/placement_agents.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "description": "Broker-dealers named in Form D Item 12 with five or more fee-paying raises, 2023Q1\u20132026Q2.",
+   "rows": 178,
+   "sources": [
+    {
+     "title": "Deal Cost Index",
+     "path": "https://dealcostindex.com/capital-raise-fees.html"
+    }
+   ],
+   "schema": {
+    "fields": [
+     {
+      "name": "broker_dealer",
+      "type": "string"
+     },
+     {
+      "name": "raises",
+      "type": "string"
+     },
+     {
+      "name": "fee_pct_median",
+      "type": "string"
+     },
+     {
+      "name": "amount_sold_median_usd",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "chapter11_retention_terms",
+   "path": "data/chapter11_retention_terms.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "description": "Retention terms of debtor professionals in US Chapter 11 cases filed 2023\u20132026, from court filings.",
+   "rows": 96,
+   "sources": [
+    {
+     "title": "Deal Cost Index",
+     "path": "https://dealcostindex.com/restructuring-fees.html"
+    }
+   ],
+   "schema": {
+    "fields": [
+     {
+      "name": "debtor",
+      "type": "string"
+     },
+     {
+      "name": "court",
+      "type": "string"
+     },
+     {
+      "name": "case_no",
+      "type": "string"
+     },
+     {
+      "name": "petition_date",
+      "type": "string"
+     },
+     {
+      "name": "liabilities",
+      "type": "string"
+     },
+     {
+      "name": "size_band",
+      "type": "string"
+     },
+     {
+      "name": "firm",
+      "type": "string"
+     },
+     {
+      "name": "role",
+      "type": "string"
+     },
+     {
+      "name": "monthly_fee_usd",
+      "type": "string"
+     },
+     {
+      "name": "transaction_fee",
+      "type": "string"
+     },
+     {
+      "name": "financing_fee",
+      "type": "string"
+     },
+     {
+      "name": "top_tier_rate_low",
+      "type": "string"
+     },
+     {
+      "name": "top_tier_rate_high",
+      "type": "string"
+     },
+     {
+      "name": "source_type",
+      "type": "string"
+     },
+     {
+      "name": "source_url",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "benchmarks",
+   "path": "data/benchmarks.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "description": "Published survey, market-report and firm-price benchmarks for deal costs not disclosed in filings.",
+   "rows": 132,
+   "sources": [
+    {
+     "title": "Deal Cost Index",
+     "path": "https://dealcostindex.com/diligence-insurance.html"
+    }
+   ],
+   "schema": {
+    "fields": [
+     {
+      "name": "topic",
+      "type": "string"
+     },
+     {
+      "name": "metric",
+      "type": "string"
+     },
+     {
+      "name": "size_band",
+      "type": "string"
+     },
+     {
+      "name": "value",
+      "type": "string"
+     },
+     {
+      "name": "value_low",
+      "type": "string"
+     },
+     {
+      "name": "value_high",
+      "type": "string"
+     },
+     {
+      "name": "unit",
+      "type": "string"
+     },
+     {
+      "name": "firm",
+      "type": "string"
+     },
+     {
+      "name": "publisher",
+      "type": "string"
+     },
+     {
+      "name": "year",
+      "type": "string"
+     },
+     {
+      "name": "source_type",
+      "type": "string"
+     },
+     {
+      "name": "quote",
+      "type": "string"
+     },
+     {
+      "name": "url",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "advisor_tier_lists",
+   "path": "data/advisor_tier_lists.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "description": "Public lists used to group investment banks, law firms and audit firms into tiers.",
+   "rows": 639,
+   "sources": [
+    {
+     "title": "Deal Cost Index",
+     "path": "https://dealcostindex.com/providers.html"
+    }
+   ],
+   "schema": {
+    "fields": [
+     {
+      "name": "role",
+      "type": "string"
+     },
+     {
+      "name": "list",
+      "type": "string"
+     },
+     {
+      "name": "firm",
+      "type": "string"
+     },
+     {
+      "name": "rank",
+      "type": "string"
+     },
+     {
+      "name": "source_url",
+      "type": "string"
+     },
+     {
+      "name": "accessed",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "data_room_vendors",
+   "path": "data/data_room_vendors.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "description": "Virtual data room vendors: self-description, pricing-page state, pricing unit, security certifications each vendor states, ownership, founding, HQ, official profile links, the use cases and customers each vendor states, and four buyer-fit facts, as published by each vendor (profile fields checked 2026-09-13/14; use-case, customer and buyer-fit fields checked 2026-09-16; pricing-page state as last read successfully between 2026-10-01 and 2026-12-07).",
+   "rows": 25,
+   "sources": [
+    {
+     "title": "Deal Cost Index",
+     "path": "https://dealcostindex.com/vdr.html"
+    }
+   ],
+   "schema": {
+    "fields": [
+     {
+      "name": "vendor",
+      "type": "string"
+     },
+     {
+      "name": "website",
+      "type": "string"
+     },
+     {
+      "name": "description",
+      "type": "string"
+     },
+     {
+      "name": "description_url",
+      "type": "string"
+     },
+     {
+      "name": "site_price_state",
+      "type": "string"
+     },
+     {
+      "name": "pricing_url",
+      "type": "string"
+     },
+     {
+      "name": "pricing_unit",
+      "type": "string"
+     },
+     {
+      "name": "certifications_stated",
+      "type": "string"
+     },
+     {
+      "name": "certifications_note",
+      "type": "string"
+     },
+     {
+      "name": "ownership",
+      "type": "string"
+     },
+     {
+      "name": "founded",
+      "type": "string"
+     },
+     {
+      "name": "hq_country",
+      "type": "string"
+     },
+     {
+      "name": "same_as",
+      "type": "string"
+     },
+     {
+      "name": "stated_use_cases",
+      "type": "string"
+     },
+     {
+      "name": "stated_use_cases_url",
+      "type": "string"
+     },
+     {
+      "name": "stated_customers",
+      "type": "string"
+     },
+     {
+      "name": "stated_customers_url",
+      "type": "string"
+     },
+     {
+      "name": "external_viewers",
+      "type": "string"
+     },
+     {
+      "name": "external_viewers_url",
+      "type": "string"
+     },
+     {
+      "name": "monthly_billing",
+      "type": "string"
+     },
+     {
+      "name": "monthly_billing_url",
+      "type": "string"
+     },
+     {
+      "name": "self_serve_signup",
+      "type": "string"
+     },
+     {
+      "name": "self_serve_signup_url",
+      "type": "string"
+     },
+     {
+      "name": "free_tier_or_trial",
+      "type": "string"
+     },
+     {
+      "name": "free_tier_or_trial_url",
+      "type": "string"
+     },
+     {
+      "name": "fit_checked",
+      "type": "string"
+     },
+     {
+      "name": "stated_situations",
+      "type": "string"
+     },
+     {
+      "name": "situations_checked",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "vdr_plans",
+   "path": "data/vdr_plans.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "description": "Data room plans each vendor lists on its own site: price, currency, billing, billable unit, seat and storage caps, published extras and the page each comes from.",
+   "rows": 164,
+   "sources": [
+    {
+     "title": "Deal Cost Index",
+     "path": "https://dealcostindex.com/vdr.html"
+    }
+   ],
+   "schema": {
+    "fields": [
+     {
+      "name": "vendor",
+      "type": "string"
+     },
+     {
+      "name": "plan",
+      "type": "string"
+     },
+     {
+      "name": "currency",
+      "type": "string"
+     },
+     {
+      "name": "price",
+      "type": "string"
+     },
+     {
+      "name": "price_basis",
+      "type": "string"
+     },
+     {
+      "name": "billing",
+      "type": "string"
+     },
+     {
+      "name": "term_months",
+      "type": "string"
+     },
+     {
+      "name": "min_seats",
+      "type": "string"
+     },
+     {
+      "name": "included_seats",
+      "type": "string"
+     },
+     {
+      "name": "max_seats",
+      "type": "string"
+     },
+     {
+      "name": "seat_label",
+      "type": "string"
+     },
+     {
+      "name": "storage_gb",
+      "type": "string"
+     },
+     {
+      "name": "overage_per_gb_month",
+      "type": "string"
+     },
+     {
+      "name": "extra_seat_price",
+      "type": "string"
+     },
+     {
+      "name": "documents_limit",
+      "type": "string"
+     },
+     {
+      "name": "max_file_gb",
+      "type": "string"
+     },
+     {
+      "name": "rooms_limit",
+      "type": "string"
+     },
+     {
+      "name": "other_limits",
+      "type": "string"
+     },
+     {
+      "name": "source_url",
+      "type": "string"
+     },
+     {
+      "name": "quote",
+      "type": "string"
+     },
+     {
+      "name": "checked",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "vdr_observations",
+   "path": "data/vdr_observations.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "description": "What each data room vendor's own site states about pricing: disclosure state, pages checked, date of the last successful check, and any third-party estimate kept for quote-only vendors with its source.",
+   "rows": 25,
+   "sources": [
+    {
+     "title": "Deal Cost Index",
+     "path": "https://dealcostindex.com/vdr.html"
+    }
+   ],
+   "schema": {
+    "fields": [
+     {
+      "name": "vendor",
+      "type": "string"
+     },
+     {
+      "name": "site_price_state",
+      "type": "string"
+     },
+     {
+      "name": "pricing_url",
+      "type": "string"
+     },
+     {
+      "name": "last_verified",
+      "type": "string"
+     },
+     {
+      "name": "access_note",
+      "type": "string"
+     },
+     {
+      "name": "observed",
+      "type": "string"
+     },
+     {
+      "name": "estimate_unit",
+      "type": "string"
+     },
+     {
+      "name": "estimate_low",
+      "type": "string"
+     },
+     {
+      "name": "estimate_high",
+      "type": "string"
+     },
+     {
+      "name": "estimate_currency",
+      "type": "string"
+     },
+     {
+      "name": "estimate_conditions",
+      "type": "string"
+     },
+     {
+      "name": "estimate_sources",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "vdr_features",
+   "path": "data/vdr_features.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "description": "Data room features each vendor states on its own website, from a fixed list of 21 checked for every vendor (2026-09-21): one row per feature a vendor states, with the vendor's own words and the page. A feature absent for a vendor means its pages checked did not state it, not that the product lacks it.",
+   "rows": 360,
+   "sources": [
+    {
+     "title": "Deal Cost Index",
+     "path": "https://dealcostindex.com/"
+    }
+   ],
+   "schema": {
+    "fields": [
+     {
+      "name": "vendor",
+      "type": "string"
+     },
+     {
+      "name": "feature",
+      "type": "string"
+     },
+     {
+      "name": "status",
+      "type": "string"
+     },
+     {
+      "name": "quote",
+      "type": "string"
+     },
+     {
+      "name": "source_url",
+      "type": "string"
+     },
+     {
+      "name": "plan_note",
+      "type": "string"
+     },
+     {
+      "name": "checked",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "vdr_scenarios",
+   "path": "data/vdr_scenarios.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "description": "Fixed data room budget examples and use-case rooms computed with the site's pricing rules (data version 2026.12.2): inputs, plan chosen, billed months, units, totals, conversion rate, limits not checked and source.",
+   "rows": 1400,
+   "sources": [
+    {
+     "title": "Deal Cost Index",
+     "path": "https://dealcostindex.com/vdr.html"
+    }
+   ],
+   "schema": {
+    "fields": [
+     {
+      "name": "scenario",
+      "type": "string"
+     },
+     {
+      "name": "scenario_kind",
+      "type": "string"
+     },
+     {
+      "name": "scenario_industry",
+      "type": "string"
+     },
+     {
+      "name": "scenario_title",
+      "type": "string"
+     },
+     {
+      "name": "scenario_why",
+      "type": "string"
+     },
+     {
+      "name": "storage_gb",
+      "type": "string"
+     },
+     {
+      "name": "admins",
+      "type": "string"
+     },
+     {
+      "name": "usage_months",
+      "type": "string"
+     },
+     {
+      "name": "billing_choice",
+      "type": "string"
+     },
+     {
+      "name": "vendor",
+      "type": "string"
+     },
+     {
+      "name": "site_price_state",
+      "type": "string"
+     },
+     {
+      "name": "price_status",
+      "type": "string"
+     },
+     {
+      "name": "fit_status",
+      "type": "string"
+     },
+     {
+      "name": "plan",
+      "type": "string"
+     },
+     {
+      "name": "billing",
+      "type": "string"
+     },
+     {
+      "name": "billed_months",
+      "type": "string"
+     },
+     {
+      "name": "minimum_commitment_months",
+      "type": "string"
+     },
+     {
+      "name": "unit",
+      "type": "string"
+     },
+     {
+      "name": "unit_price",
+      "type": "string"
+     },
+     {
+      "name": "units",
+      "type": "string"
+     },
+     {
+      "name": "currency",
+      "type": "string"
+     },
+     {
+      "name": "total",
+      "type": "string"
+     },
+     {
+      "name": "total_usd",
+      "type": "string"
+     },
+     {
+      "name": "fx_rate",
+      "type": "string"
+     },
+     {
+      "name": "extras",
+      "type": "string"
+     },
+     {
+      "name": "not_checked",
+      "type": "string"
+     },
+     {
+      "name": "reason",
+      "type": "string"
+     },
+     {
+      "name": "source_url",
+      "type": "string"
+     },
+     {
+      "name": "checked",
+      "type": "string"
+     },
+     {
+      "name": "data_version",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "ma_engagement_terms",
+   "path": "data/ma_engagement_terms.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "description": "How often a US merger proxy or tender-offer statement mentions each term of the financial advisor's engagement, over 660 filings read from EDGAR. A share is a share of filings whose text contains that language; a proxy summarises the engagement letter rather than reproducing it, so a term that is not mentioned is not a term that does not exist. Selectors: tools/research/fetch_engagement_terms.py.",
+   "rows": 10,
+   "sources": [
+    {
+     "title": "Deal Cost Index",
+     "path": "https://dealcostindex.com/"
+    }
+   ],
+   "schema": {
+    "fields": [
+     {
+      "name": "term",
+      "type": "string"
+     },
+     {
+      "name": "label",
+      "type": "string"
+     },
+     {
+      "name": "filings_mentioning",
+      "type": "string"
+     },
+     {
+      "name": "filings_read",
+      "type": "string"
+     },
+     {
+      "name": "share",
+      "type": "string"
+     },
+     {
+      "name": "example_quote",
+      "type": "string"
+     },
+     {
+      "name": "example_filing",
+      "type": "string"
+     }
+    ]
+   }
+  }
+ ]
+}

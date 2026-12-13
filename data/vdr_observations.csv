@@ -1,0 +1,26 @@
+vendor,site_price_state,pricing_url,last_verified,access_note,observed,estimate_unit,estimate_low,estimate_high,estimate_currency,estimate_conditions,estimate_sources
+Ansarada,published_numeric,https://www.ansarada.com/article/pricing-guide,2026-10-29,"Prices from the vendor’s pricing guide dated 2026-05-07. The guide says a 12-month term can reduce the monthly rate by 50%; its own table shows 30–53% depending on storage, and the table is used.",,,,,,,
+Brainloop,not_found_on_checked_pages,https://www.brainloop.com/en/ (redirects to https://brainloop.com/en/),2026-10-29,,,,,,,,
+CapLinked,published_numeric,https://www.caplinked.com/pricing/,2026-10-29,,,,,,,,
+Clinked,published_numeric,https://www.clinked.com/pricing,2026-10-29,,,,,,,,
+Datasite,quote_required,https://www.datasite.com/,2026-10-29,,,"per year, contract value",2680,46300,USD,"Median of anonymised buyer contracts on Vendr, with the lowest and highest shown; plan, storage and term not stated",https://www.vendr.com/marketplace/datasite
+DFIN Venue,quote_required,https://www.dfinsolutions.com/products/venue,2026-10-29,,,,,,,,
+Digify,published_numeric,https://digify.com/pricing,2026-10-29,,,,,,,,
+Diligent,quote_required,https://www.diligent.com/solutions/transaction-readiness,2026-10-29,,,,,,,,
+Dillien,published_numeric,https://dillien.com/pricing,2026-10-29,,,,,,,,
+DocSend,published_numeric,https://www.docsend.com/pricing/,2026-10-01,,,,,,,,
+Drooms,published_numeric,https://drooms.com/en/pricing/ (redirects to https://drooms.com/pricing/),2026-10-29,,,,,,,,
+EthosData,quote_required,https://www.ethosdata.com/dataroom-pricing/,2026-10-29,,,,,,,,
+Firmex,quote_required,https://www.firmex.com/pricing/,2026-10-29,,,"per year, contract value",,10000,USD,"Average and maximum annual cost reported in a Vendr buyer guide; plan, storage and term not stated",https://www.vendr.com/buyer-guides/firmex
+FirmRoom,published_numeric,https://firmroom.com/pricing,2026-10-29,,,,,,,,
+Fordata,published_numeric,https://fordatagroup.com/pricing/,2026-10-29,,,,,,,,
+Ideals,quote_required,https://www.idealsvdr.com/virtual-data-room-pricing/,2026-10-29,,,"per year, contract value",6054,73038,USD,"Median of anonymised buyer contracts on Vendr, with the lowest and highest shown; plan, storage and term not stated",https://www.vendr.com/marketplace/ideals-solutions-group
+Imprima,quote_required,https://www.imprima.com/pricing (redirects to https://www.imprima.com/contact/sales),2026-10-29,,,,,,,,
+Intralinks,quote_required,https://www.intralinks.com/request-quote,2026-10-01,,,"per year, contract value",10000,150803,USD,"Median of anonymised buyer contracts on Vendr, with the lowest and highest shown; plan, storage and term not stated",https://www.vendr.com/marketplace/intralinks
+Mage,promotional_free,https://www.magelegal.com/,2026-10-29,,Data room listed as free for a limited time; end date and later price not stated.,,,,,,
+Papermark,published_numeric,https://www.papermark.com/pricing,2026-10-29,,,,,,,,
+Peony,published_numeric,https://www.peony.ink/pricing,2026-12-07,,,,,,,,
+SecureDocs,published_numeric,https://www.securedocs.com/pricing (redirects to https://www.onit.com/products/clm/securedocs/),2026-10-29,,,,,,,,
+ShareVault,quote_required,https://www.sharevault.com/pricing (redirects to https://sharevault.com/pricing/),2026-10-29,,,per month,199,,USD,"Express plan, listed as usage based; Pro and Enterprise quoted on request",https://www.capterra.com/p/130912/ShareVault/pricing/
+SmartRoom,published_numeric,https://smartroom.com/,2026-10-29,,,,,,,,
+Virtual Vaults,published_numeric,https://virtualvaults.com/pricing/ (302 to https://www.virtualvaults.com/data-room-pricing),2026-10-29,,,,,,,,

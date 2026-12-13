@@ -1,0 +1,361 @@
+vendor,feature,status,quote,source_url,plan_note,checked
+Ansarada,dynamic_watermark,stated,"Set role-based access controls at folder and document level, apply dynamic watermarking, and set document expiry dates.",https://www.ansarada.com/data-room,,2026-10-29
+Ansarada,view_only,stated,You can restrict downloads and printing and apply dynamic watermarks to deter leaks.,https://www.ansarada.com/data-room,,2026-10-29
+Ansarada,granular_permissions,stated,"Set role-based access controls at folder and document level, apply dynamic watermarking, and set document expiry dates.",https://www.ansarada.com/data-room,,2026-10-29
+Ansarada,nda_gate,stated,admins can add/upload their own terms to the room to which users must agree before being able to log in.,https://help.ansarada.com/en/articles/2604209-how-to-add-terms-of-access,,2026-10-29
+Ansarada,access_expiry_revoke,stated,"When you remove someone from the room, their access expires instantly – including any files saved outside the platform.",https://www.ansarada.com/data-room/transactions-security,,2026-10-29
+Ansarada,two_factor,stated,"Ansarada supports SSO and provides MFA options, including authenticator based MFA.",https://www.ansarada.com/data-room,,2026-10-29
+Ansarada,sso,stated,"Ansarada supports SSO and provides MFA options, including authenticator based MFA.",https://www.ansarada.com/data-room,,2026-10-29
+Ansarada,redaction,stated,Control your deal down to the letter with smart redaction.,https://www.ansarada.com,,2026-10-29
+Ansarada,qa_module,stated,Streamlined Q&A,https://www.ansarada.com/pricing,,2026-10-29
+Ansarada,page_analytics,stated,"Track every document view, download and user action in real time.",https://www.ansarada.com/data-room,,2026-10-29
+Ansarada,audit_trail,stated,"Capture full audit trails of all activity, including detailed reporting on access setup, user behaviour, and document interactions.",https://www.ansarada.com/data-room/transactions-security,,2026-10-29
+Ansarada,bulk_upload,stated,"use Smart Upload to bulk load files, and our AI will automatically sort and structure them into the right categories.",https://www.ansarada.com/pricing,,2026-10-29
+Ansarada,auto_index,stated,Auto numbering lets Room Administrators control the format of folders and subfolders in the Document index.,https://help.ansarada.com/en/articles/2604296-how-to-update-the-default-number-settings,,2026-10-29
+Ansarada,full_text_search,stated,Everyone in the Room can search for phrases or words within all files that contain text and that are available to them.,https://help.ansarada.com/en/articles/2597682-how-to-search-for-documents,,2026-10-29
+Ansarada,ai_features,stated,Ask AiDA - Your AI Assistant,https://www.ansarada.com,,2026-10-29
+Ansarada,custom_branding,stated,"You're able to customize your deal room by changing the room's name, URL, or adding your own logo.",https://help.ansarada.com/en/articles/2604228-customize-your-deal-room,,2026-10-29
+Ansarada,data_residency,stated,"Ansarada offers a choice of data storage locations for documents at rest, with specific regions listed in its support documentation.",https://www.ansarada.com/data-room,,2026-10-29
+Ansarada,public_api,stated,Articles related to each of our Partners and API integrations,https://help.ansarada.com/en/,,2026-10-29
+Brainloop,dynamic_watermark,stated,Personalised watermarks are generated automatically,https://brainloop.com/en/solutions/brainloop-dealroom,,2026-10-29
+Brainloop,granular_permissions,stated,Granular permissions management,https://brainloop.com/en/solutions/brainloop-dealroom,,2026-10-29
+Brainloop,nda_gate,stated,Acceptance of terms of use is a precondition to be granted access,https://brainloop.com/en/solutions/brainloop-dealroom,,2026-10-29
+Brainloop,access_expiry_revoke,stated,Time limit for access,https://brainloop.com/en/solutions/brainloop-dealroom,,2026-10-29
+Brainloop,two_factor,stated,Two-factor authentication,https://brainloop.com/en/solutions/brainloop-dealroom,,2026-10-29
+Brainloop,qa_module,stated,"Integrated Q&A module for fast, structured responses to a wide range of questions",https://brainloop.com/en/solutions/brainloop-dealroom,,2026-10-29
+Brainloop,audit_trail,stated,The virtual dataroom solution with a leading security architecture and a audit trail of all activities.,https://brainloop.com/en/solutions/brainloop-dealroom,,2026-10-29
+Brainloop,auto_index,stated,Automatic indexing of dataroom content with easy adaptation of document structure,https://brainloop.com/en/solutions/brainloop-dealroom,,2026-10-29
+CapLinked,dynamic_watermark,stated,CapLinked enables you to add dynamic watermarks displaying user information such as email and IP address on viewed or,https://www.caplinked.com/features/,,2026-10-29
+CapLinked,view_only,stated,View-only Access,https://www.caplinked.com/pricing,,2026-10-29
+CapLinked,granular_permissions,stated,Define access levels for every user. Files are private by default and access can be revoked at any time.,https://www.caplinked.com/security/,,2026-10-29
+CapLinked,nda_gate,stated,Custom NDA / Disclaimers / Terms of Access,https://www.caplinked.com/pricing,,2026-10-29
+CapLinked,access_expiry_revoke,stated,Access Expiration by Time,https://www.caplinked.com/pricing,,2026-10-29
+CapLinked,two_factor,stated,Enforceable 2-Factor Authentication,https://www.caplinked.com/pricing,,2026-10-29
+CapLinked,sso,stated,"Enterprise-Grade Security with advanced IP whitelisting, real-time virus scanning, and secure SAML-based SSO.",https://www.caplinked.com/pricing,Listed under 'Why Choose Enterprise?',2026-10-29
+CapLinked,redaction,stated,"Advanced Tools like PDF editing, redaction, and robust permission controls.",https://www.caplinked.com/pricing,Listed under 'Why Choose Enterprise?',2026-10-29
+CapLinked,qa_module,stated,CapLinked's EZ Q&A tool streamlines communication by allowing users to ask and answer questions directly within the platform,https://www.caplinked.com/features/,,2026-10-29
+CapLinked,audit_trail,stated,Activity Tracker / Audit Trail,https://www.caplinked.com/pricing,,2026-10-29
+CapLinked,bulk_upload,stated,"Upload files in bulk, organize documents into customizable folders, and streamline workflows with our user-friendly interface",https://www.caplinked.com/features/,,2026-10-29
+CapLinked,auto_index,stated,Automatic File Indexing,https://www.caplinked.com/pricing,,2026-10-29
+CapLinked,full_text_search,stated,Advanced Full Text Search (OCR),https://www.caplinked.com/pricing,,2026-10-29
+CapLinked,ai_features,stated,AI-Powered Document Intelligence,https://www.caplinked.com,,2026-10-29
+CapLinked,esignature,stated,Electronic Signatures,https://www.caplinked.com/pricing,,2026-10-29
+CapLinked,custom_branding,stated,Custom Branding / Login Page / Invitations,https://www.caplinked.com/pricing,,2026-10-29
+CapLinked,spreadsheet_view,stated,"Securely collaborate across teams directly within your VDR with CapLinked’s built-in Excel, Word, and PDF editors.",https://www.caplinked.com/enterprise-information-control/,,2026-10-29
+CapLinked,public_api,stated,Custom API Integrations for streamlined workflows tailored to your processes.,https://www.caplinked.com/pricing,Listed under 'Why Choose Enterprise?',2026-10-29
+Clinked,dynamic_watermark,stated,Dynamic Watermarking,https://www.clinked.com/pricing,VDR plan,2026-10-29
+Clinked,view_only,stated,"allowing administrators to control who can view, download, edit, print, or share specific documents and folders.",https://www.clinked.com/frequently-asked-questions,,2026-10-29
+Clinked,granular_permissions,stated,"allowing administrators to control who can view, download, edit, print, or share specific documents and folders.",https://www.clinked.com/frequently-asked-questions,'Role-Based Permissions' listed under Premium,2026-10-29
+Clinked,nda_gate,stated,"Gate sensitive documents behind one-click NDA acceptance, with legal enforceability, a detailed audit trail of the signing, and automated user blockage if terms aren’t accepted.",https://www.clinked.com/virtual-data-room,,2026-10-29
+Clinked,access_expiry_revoke,stated,Link Expiration,https://www.clinked.com/pricing,,2026-10-29
+Clinked,two_factor,stated,Enforcing 2FA,https://www.clinked.com/pricing,Premium,2026-10-29
+Clinked,sso,stated,Active Directory & Single-Sign-On,https://www.clinked.com/pricing,Enterprise; 'SSO & SLA Options' on VDR plan,2026-10-29
+Clinked,redaction,stated,Redaction,https://www.clinked.com/pricing,VDR plan,2026-09-21
+Clinked,qa_module,stated,Powerful Q&A,https://www.clinked.com/pricing,VDR plan,2026-10-29
+Clinked,audit_trail,stated,Audit Trail,https://www.clinked.com/pricing,Standard,2026-09-21
+Clinked,bulk_upload,stated,Bulk Upload,https://www.clinked.com/pricing,,2026-09-21
+Clinked,full_text_search,stated,Full Text Search,https://www.clinked.com/pricing,Standard,2026-10-29
+Clinked,esignature,stated,"Clinked’s M&A data room integrates e-signatures, enabling secure and quick document approvals.",https://www.clinked.com/industries/m-a-data-room,,2026-10-29
+Clinked,custom_branding,stated,Your Own Domain (URL),https://www.clinked.com/pricing,Standard,2026-10-29
+Clinked,data_residency,stated,Choice of Data Center Locations (US/EU/Row),https://www.clinked.com/pricing,Enterprise,2026-10-29
+Clinked,public_api,stated,API documentation,https://www.clinked.com,,2026-10-29
+Datasite,dynamic_watermark,stated,"Customize watermarks for each recipient, so you always know who has your documents.",https://www.datasite.com/en/products/apps/watermark,Watermark app in the Datasite Marketplace (watermarks documents for multiple recipients before sending),2026-10-29
+Datasite,granular_permissions,stated,"Then compare project, folder, and file settings with the intuitive graphic user interface.",https://www.datasite.com/en/resources/faqs/how-do-i-set-up-permissions,,2026-10-29
+Datasite,access_expiry_revoke,stated,Set revoke access to downloaded documents by role. That includes all Microsoft Office and PDF files.,https://www.datasite.com/en/resources/faqs,,2026-09-21
+Datasite,two_factor,stated,"Option for single sign-on (SSO), multi-factor authentication (MFA), and information rights management (IRM)",https://www.datasite.com/en/company/why-datasite,,2026-10-29
+Datasite,sso,stated,"Option for single sign-on (SSO), multi-factor authentication (MFA), and information rights management (IRM)",https://www.datasite.com/en/company/why-datasite,,2026-10-29
+Datasite,redaction,stated,"Redaction Protect your deal with AI that removes sensitive names, figures, and clauses across your full document set.",https://www.datasite.com/en/products/diligence,,2026-10-29
+Datasite,qa_module,stated,"Q&A Track open questions, route to the right expert, and keep a complete audit trail.",https://www.datasite.com/en/products/diligence,,2026-10-01
+Datasite,audit_trail,stated,"Q&A Track open questions, route to the right expert, and keep a complete audit trail.",https://www.datasite.com/en/products/diligence,,2026-10-01
+Datasite,bulk_upload,stated,upload documents with drag‑and‑drop or the Inbox feature,https://www.datasite.com/en/products/prepare,stated for Datasite Prepare (pre-launch project that converts to Diligence),2026-10-29
+Datasite,ai_features,stated,"Blueflame AI assistant Ask questions across your data room, get sourced responses, and find any gaps before bidders do.",https://www.datasite.com/en/products/diligence,,2026-10-29
+Datasite,esignature,stated,"Digitally sign contracts, NDAs, and other documents in the security of Datasite. Add electronic signatures to PDFs",https://www.datasite.com/en/products/apps/fill-and-sign,Fill and Sign app in the Datasite Marketplace,2026-10-29
+Datasite,public_api,stated,Datasite APIs,https://www.datasite.com,,2026-10-29
+DFIN Venue,dynamic_watermark,stated,"Administrators control access, views, prints, saves, edits, and uploads and can automatically watermark files with user information.",https://www.dfinsolutions.com/products/venue/corporate-repository,stated on the Venue Corporate Repository page,2026-10-29
+DFIN Venue,view_only,stated,"This secure document sharing ensures you can prevent unauthorized downloading, printing, or viewing",https://www.dfinsolutions.com/products/venue,,2026-10-29
+DFIN Venue,granular_permissions,stated,Multi-Group Permissions,https://www.dfinsolutions.com/products/venue,,2026-10-29
+DFIN Venue,two_factor,stated,MFA & SSO Integration,https://www.dfinsolutions.com/products/venue,,2026-10-29
+DFIN Venue,sso,stated,MFA & SSO Integration,https://www.dfinsolutions.com/products/venue,,2026-10-29
+DFIN Venue,redaction,stated,Increase productivity by erasing sensitive data using data room tools so there's no risk of confidential details being leaked by accident.,https://www.dfinsolutions.com/products/venue,,2026-10-29
+DFIN Venue,page_analytics,stated,"Monitor user activity, document views and engagement metrics to drive deals faster and with greater responsivity and visibility.",https://www.dfinsolutions.com/products/venue,,2026-10-29
+DFIN Venue,audit_trail,stated,built-in audit trails for full deal transparency,https://www.dfinsolutions.com/products/venue,,2026-10-29
+DFIN Venue,bulk_upload,stated,Drag and drop convenience bulk uploads folders and files and keeps everything organized.,https://www.dfinsolutions.com/products/venue/corporate-repository,stated on the Venue Corporate Repository page,2026-10-29
+DFIN Venue,ai_features,stated,"Embedded directly within Venue®, AI Document Summaries and AI Document Translation help accelerate due",https://www.dfinsolutions.com/products/venue,,2026-10-01
+Digify,dynamic_watermark,stated,Automatically watermark documents with recipients’ information.,https://digify.com/security.html,,2026-10-29
+Digify,view_only,stated,"Control access by user, group, or domain. Assign precise rights for view, print, or download.",https://digify.com/features.html,,2026-10-29
+Digify,granular_permissions,stated,"Control access by user, group, or domain. Assign precise rights for view, print, or download.",https://digify.com/features.html,,2026-10-29
+Digify,nda_gate,stated,Require acceptance of your Terms of Access before viewing. Keep a verifiable audit of consent.,https://digify.com/features.html,,2026-10-29
+Digify,access_expiry_revoke,stated,"Revoke or set access to expire anytime, even offline, once authorized.",https://digify.com/features.html,,2026-10-29
+Digify,screenshot_protection,stated,Screenshot protection,https://digify.com/features.html,,2026-10-29
+Digify,two_factor,stated,"Digify protects your data with AES-256 encryption, two-factor authentication, and ISO 27001 certification.",https://digify.com/due-diligence.html,,2026-10-29
+Digify,sso,stated,"Connect Okta, Azure AD, OneLogin, and more. Enforce corporate policies with centralized auth.",https://digify.com/features.html,,2026-10-29
+Digify,qa_module,stated,"Secure collaboration with built‑in Q&A and Office editing, presented with your brand at every touchpoint.",https://digify.com/features.html,,2026-10-29
+Digify,page_analytics,stated,Send a single file with copy protection and detailed page-by-page tracking.,https://digify.com,,2026-10-29
+Digify,audit_trail,stated,"Securely share files or folders with access control, Q&A, and audit logs.",https://digify.com,,2026-10-29
+Digify,bulk_upload,stated,Option 2: Drag & drop (recommended) You can use this method to upload multiple folders and files.,https://help.digify.com/en/articles/662886-uploading-files-or-folders-to-a-data-room,,2026-10-29
+Digify,auto_index,stated,File Index is a data room feature that automatically assigns an index number to data room files.,https://help.digify.com/en/articles/6227500-how-to-exclude-the-file-index-from-the-names-of-your-downloaded-data-room-files,,2026-10-29
+Digify,esignature,stated,Learn how to include an e-signature link in your Digify document using Adobe Web Form & DocuSign Powerform,https://help.digify.com/en/articles/6972012-how-to-allow-recipients-guests-to-sign-your-documents,via third-party Adobe Sign or DocuSign; the article says recipients are 'redirected out of Digify to a third-party site',2026-10-29
+Digify,custom_branding,stated,Your logo & branding,https://digify.com/features.html,,2026-10-29
+Digify,spreadsheet_view,stated,"Edit Word, Excel, and PowerPoint directly in Digify with version history and access controls intact.",https://digify.com/features.html,,2026-10-29
+Digify,data_residency,stated,Store your data in the region that suits your compliance needs.,https://digify.com/features.html,,2026-10-29
+Digify,public_api,stated,"Connect 8,000+ apps via Zapier or use our API",https://digify.com,,2026-10-29
+Diligent (Data Rooms / Boards),dynamic_watermark,stated,protect your content with user-based watermarking through the flexible administration features.,https://www.diligent.com/lp/board-management-software-security,stated for Diligent Boards (the site has no data-room product page),2026-10-29
+Diligent (Data Rooms / Boards),granular_permissions,stated,"Role-based permissions, encryption, and audit trails keep you protected — even under scrutiny.",https://www.diligent.com/products/boards,,2026-10-01
+Diligent (Data Rooms / Boards),audit_trail,stated,"Role-based permissions, encryption, and audit trails keep you protected — even under scrutiny.",https://www.diligent.com/products/boards,,2026-10-01
+Diligent (Data Rooms / Boards),ai_features,stated,"Transform dense board book content into clear, distilled, actionable insights.",https://www.diligent.com/products/boards,,2026-10-01
+Diligent (Data Rooms / Boards),esignature,stated,Vote securely with e-signature and audit logs.,https://www.diligent.com/products/boards,,2026-10-29
+Diligent (Data Rooms / Boards),data_residency,stated,"You may choose an alternative storage region to suit your physical, legal, security, or performance needs.",https://www.diligent.com/trust,,2026-10-29
+Dillien,view_only,stated,"What can be restricted View, download, manage items, Q&A, read findings, write findings",https://dillien.com/data-room/features,,2026-10-29
+Dillien,granular_permissions,stated,"Restrict per file, per folder, per request, per party or per person.",https://dillien.com/data-room/features,,2026-10-29
+Dillien,access_expiry_revoke,stated,This enables greater flexibility by allowing read access to be granted or revoked at any depth within the folder structure.,https://dillien.com/articles/product-update-17-12-25,,2026-10-29
+Dillien,two_factor,stated,Two-factor authentication by email on every account,https://dillien.com,,2026-10-29
+Dillien,qa_module,stated,"A question is anchored to the file it concerns, not to a thread.",https://dillien.com/data-room/features,,2026-10-29
+Dillien,audit_trail,stated,a complete audit log of everything that happened in the room,https://dillien.com,,2026-10-01
+Dillien,auto_index,stated,Automatic indexing and numbering,https://dillien.com/data-room/features,,2026-10-29
+Dillien,full_text_search,stated,"And search now goes straight into the content, not just file names.",https://dillien.com/articles/a-brand-new-version-of-dillien-is-here,,2026-10-29
+Dillien,ai_features,stated,"AI and integrations Connect an AI assistant, scoped to your access.",https://dillien.com,,2026-10-29
+Dillien,spreadsheet_view,stated,"Any file type, incl. Excel",https://dillien.com/pricing,,2026-10-29
+Dillien,data_residency,stated,EU data residency.,https://dillien.com,,2026-10-29
+DocSend,dynamic_watermark,stated,"With dynamic watermarks, you can create adaptive watermarks to reflect the current visitor's information, which helps secure your content even further.",https://help.dropbox.com/share/dropbox-docsend-watermarks,help article: 'applies to customers on DocSend Advanced and Advanced Data Rooms'; pricing lists 'Dynamic watermarking' under Advanced,2026-10-29
+DocSend,view_only,stated,Set expiration dates and turn on or off the ability to download.,https://www.docsend.com/features/sharing/,,2026-10-01
+DocSend,granular_permissions,stated,"You can grant viewing, downloading, or uploading privileges to visitors and groups, or set granular permissions down to the file level.",https://www.docsend.com/features/virtual-data-room/,pricing: 'Folder and file level security' on Advanced; 'Group visitor permissions' on Advanced Data Rooms,2026-10-01
+DocSend,nda_gate,stated,NDAs and gating agreements,https://www.docsend.com/pricing/,Advanced and above,2026-10-01
+DocSend,access_expiry_revoke,stated,Set expiration dates and turn on or off the ability to download.,https://www.docsend.com/features/sharing/,,2026-10-01
+DocSend,sso,stated,"SSO: Okta, OneLogin, Azure",https://www.docsend.com/pricing/,marked as an additional-cost add-on on the pricing comparison,2026-10-01
+DocSend,qa_module,stated,Centralized Q&A management,https://www.docsend.com/features/m-and-a/,,2026-10-01
+DocSend,page_analytics,stated,Page-by-page analytics,https://www.docsend.com,,2026-10-01
+DocSend,audit_trail,stated,Data room audit log,https://www.docsend.com/pricing/,Advanced Data Rooms,2026-10-01
+DocSend,bulk_upload,stated,"Get started quickly with templates, auto-indexing, and drag-and-drop features.",https://www.docsend.com/features/virtual-data-room/,,2026-10-01
+DocSend,auto_index,stated,"Upon enabling, DocSend will automatically index all of your files and folders in a numerical structure.",https://help.dropbox.com/plans/dropbox-docsend-advanced-data-rooms-plan,Advanced Data Rooms plan,2026-10-29
+DocSend,full_text_search,stated,Full-text search,https://www.docsend.com/pricing/,,2026-10-01
+DocSend,esignature,stated,Unlimited eSignature,https://www.docsend.com/pricing/,listed under Standard,2026-10-01
+DocSend,custom_branding,stated,Customizable branding,https://www.docsend.com/pricing/,listed under Standard; 'Branded custom subdomain' also in the comparison,2026-10-01
+DocSend,spreadsheet_view,stated,Spreadsheets can be previewed in the DocSend document viewer without link recipients having to download them first.,https://help.dropbox.com/view-edit/dropbox-docsend-spreadsheet-viewer-support,help: spreadsheets 'must be 40 MB or smaller' to preview,2026-10-29
+Drooms,view_only,stated,"Set user permissions right down to the document level to edit, view, print and save.",https://drooms.com/pricing/,,2026-10-29
+Drooms,granular_permissions,stated,"Set user permissions right down to the document level to edit, view, print and save.",https://drooms.com/pricing/,,2026-10-29
+Drooms,two_factor,stated,Add an additional level of security to access your data room using a security code sent via SMS.,https://drooms.com/pricing/,,2026-10-29
+Drooms,sso,stated,SSO (Single Sign-On),https://drooms.com/pricing/,,2026-10-29
+Drooms,redaction,stated,Our built-in redaction feature allows you to protect sensitive information without the need to run third-party software.,https://drooms.com/pricing/,,2026-10-29
+Drooms,qa_module,stated,Set up complex Q&A processes with various approval levels in a matter of minutes.,https://drooms.com/pricing/,,2026-10-29
+Drooms,page_analytics,stated,"Choose from more than twelve reports to track every user action, visualise time spent on your documents and export the report to Excel.",https://drooms.com/pricing/,,2026-10-29
+Drooms,audit_trail,stated,"Give every stakeholder the right level of access, backed by enterprise‑grade permissions and full audit trails across your data room.",https://drooms.com/drooms-hub/,,2026-10-29
+Drooms,bulk_upload,stated,Drag and drop files or send via email.,https://drooms.com,,2026-10-29
+Drooms,full_text_search,stated,OCR Text-Based Search,https://drooms.com/pricing/,,2026-10-29
+Drooms,ai_features,stated,"Our in-house developed AI analyses documents in the data room instantly, reducing deal preparation and due diligence by up to 50%.",https://drooms.com,,2026-10-29
+Drooms,custom_branding,stated,Personalise projects with your company logo for an added touch of professionalism.,https://drooms.com/pricing/,,2026-10-29
+EthosData,dynamic_watermark,stated,Dynamic watermarking: Display identifying information on viewed or downloaded documents to discourage unauthorised sharing.,https://www.ethosdata.com,,2026-10-29
+EthosData,view_only,stated,"Protected document access: Control whether authorised users can view, download, print or edit sensitive information.",https://www.ethosdata.com,,2026-10-29
+EthosData,granular_permissions,stated,Create role-based permissions and user groups,https://www.ethosdata.com,,2026-10-29
+EthosData,nda_gate,stated,"diligence checklist, custom terms of access, standard",https://www.ethosdata.com/dataroom-pricing/,Core (included in all plans),2026-10-29
+EthosData,access_expiry_revoke,stated,"Set view, download, and print rights per folder or per file — and revoke access instantly at any time.",https://www.ethosdata.com/due-diligence-data-room/,,2026-10-29
+EthosData,screenshot_protection,stated,"Download, print, and screenshot restrictions per user",https://www.ethosdata.com/due-diligence-data-room/,,2026-10-29
+EthosData,two_factor,stated,Two-factor authentication: Add an additional identity-verification step before participants can access the data room.,https://www.ethosdata.com,,2026-10-29
+EthosData,sso,stated,Single sign-on and API integration,https://www.ethosdata.com/dataroom-pricing/,Enterprise ('add-on ... available on this tier once your requirements are confirmed'),2026-10-29
+EthosData,redaction,stated,AI-powered redaction,https://www.ethosdata.com/dataroom-pricing/,Core (included in all plans),2026-10-29
+EthosData,qa_module,stated,Q&A Management,https://www.ethosdata.com,,2026-10-29
+EthosData,page_analytics,stated,Identify engagement with key documents,https://www.ethosdata.com,,2026-10-29
+EthosData,audit_trail,stated,Review detailed audit trails,https://www.ethosdata.com,,2026-10-29
+EthosData,bulk_upload,stated,Bulk upload preserving your full folder structure,https://www.ethosdata.com/due-diligence-data-room/,,2026-10-29
+EthosData,full_text_search,stated,Full-text search across all document contents,https://www.ethosdata.com/due-diligence-data-room/,,2026-10-29
+EthosData,ai_features,stated,AI chat with document,https://www.ethosdata.com/dataroom-pricing/,Premier; AI-powered redaction on Core,2026-10-29
+EthosData,esignature,stated,eSignature,https://www.ethosdata.com/dataroom-pricing/,Core (included in all plans),2026-09-21
+EthosData,data_residency,stated,"Data-location options Specific certifications, features and data-hosting arrangements should be confirmed for your chosen plan, legal entity and region.",https://www.ethosdata.com/virtual-data-room-for-ma/,"the M&A page adds that feature availability 'may depend on the selected plan, file type, storage region and service arrangement'",2026-10-29
+EthosData,public_api,stated,Single sign-on and API integration,https://www.ethosdata.com/dataroom-pricing/,Enterprise (API integration add-on),2026-10-29
+Firmex,dynamic_watermark,stated,You may add the following fields to the watermark: User Name Email Address Company Name Date,https://support.firmex.com/hc/en-us/articles/6157119968795-Settings-Project-Watermark-Configuration,,2026-10-29
+Firmex,view_only,stated,"Disable the save, print, copy, and share actions",https://www.firmex.com/virtual-data-room/security/,,2026-10-29
+Firmex,granular_permissions,stated,"control your data room access at a granular level — from site, to project, down to the folder, and even document level",https://www.firmex.com/virtual-data-room/security/,,2026-10-29
+Firmex,nda_gate,stated,only opens when a user has agreed to the project's NDA and entered the project,https://support.firmex.com/hc/en-us/articles/360001535873-Product-Updates,,2026-10-29
+Firmex,access_expiry_revoke,stated,Revoke documents remotely Remove access to a file remotely in an instant.,https://www.firmex.com/virtual-data-room/security/,,2026-10-29
+Firmex,two_factor,stated,"requiring users and administrators to login with two factors, such as a password plus a unique one-time pin (OTP).",https://www.firmex.com/virtual-data-room/security/,,2026-10-29
+Firmex,sso,stated,Enable SSO to integrate a data room login with an existing identity provider for maximized user security.,https://www.firmex.com/virtual-data-room/security/,pricing page lists 'integrated single sign-on' under 'Why choose a subscription?',2026-10-29
+Firmex,redaction,stated,by redacting personally identifiable information on documents directly in the data room.,https://www.firmex.com/virtual-data-room/,,2026-10-29
+Firmex,qa_module,stated,"Streamline questions and answers with a purpose-built tool that lets you manage, route, and address multiple questions quickly.",https://www.firmex.com/virtual-data-room/,,2026-10-29
+Firmex,page_analytics,stated,"Gain insight by monitoring when each user logs on to the data room, which files they access, and how much time they spend with documents.",https://www.firmex.com/virtual-data-room/security/,,2026-10-29
+Firmex,audit_trail,stated,All communication with users and all data room activity are recorded in a full audit trail.,https://www.firmex.com/virtual-data-room/,,2026-10-29
+Firmex,bulk_upload,stated,Simply drag and drop up to 50 GB files or add them via Email In. Stay organized with automatic indexing.,https://www.firmex.com/virtual-data-room/,,2026-10-29
+Firmex,auto_index,stated,"Starting this month, new projects will have a default numbering schema for folders of 1.1.1.1.",https://support.firmex.com/hc/en-us/articles/360001535873-Product-Updates,,2026-10-29
+Firmex,full_text_search,stated,OCR allows scanned documents to be easily searched when working within the VDR.,https://support.firmex.com/hc/en-us/articles/360001535873-Product-Updates,,2026-10-29
+Firmex,custom_branding,stated,custom branding to make the site your own,https://www.firmex.com/virtual-data-room/,,2026-10-29
+Firmex,spreadsheet_view,stated,The Firmex Excel viewer allows you to experience Excel spreadsheets in the browser with native-like viewing and navigation features.,https://support.firmex.com/hc/en-us/articles/6952961410331-Firmex-Viewer-View-Documents-Online,,2026-10-29
+Firmex,data_residency,stated,"With storage locations in Canada, the United States, and the European Union (Germany), you have the option to choose where your data room documents reside.",https://www.firmex.com/virtual-data-room/,,2026-10-29
+Firmex,public_api,stated,The Firmex application programming interface (API) enables developers to integrate their Firmex virtual data room with existing third-party enterprise systems.,https://www.firmex.com/virtual-data-room-2/api/,,2026-10-29
+FirmRoom,dynamic_watermark,stated,"If a watermark is dynamic, choose if it shows the user name, email, date/time, or IP address",https://firmroom.com/blog/firmroom-admin-user-guide,,2026-10-29
+FirmRoom,view_only,stated,"For sensitive documents, use view-only permissions so no unauthorized changes can be made.",https://firmroom.com/security,,2026-10-29
+FirmRoom,granular_permissions,stated,"Effortlessly add users, set group-level permissions, and specify who has access to files and folders.",https://firmroom.com/virtual-data-room,,2026-10-29
+FirmRoom,nda_gate,stated,"Collect and track NDAs before granting access — fast, simple, integrated.",https://firmroom.com/pricing,,2026-10-29
+FirmRoom,access_expiry_revoke,stated,"Security features built directly into the platform—document expiration, fully customizable access, password identification, timed logout",https://firmroom.com/help-center-items/how-secure-is-firmroom,,2026-10-29
+FirmRoom,two_factor,stated,Two-factor authentication,https://firmroom.com/pricing,,2026-10-29
+FirmRoom,redaction,stated,Basic redaction,https://firmroom.com/pricing,,2026-10-29
+FirmRoom,qa_module,stated,"Complete audit & usage analytics See who accessed what, when, and for how long — complete visibility.",https://firmroom.com/pricing,,2026-10-29
+FirmRoom,page_analytics,stated,User- and document-level analytics,https://firmroom.com/pricing,,2026-10-29
+FirmRoom,audit_trail,stated,Full audit trail,https://firmroom.com/pricing,,2026-10-29
+FirmRoom,bulk_upload,stated,Drag-and-drop uploads,https://firmroom.com/pricing,,2026-10-29
+FirmRoom,auto_index,stated,Auto indexing,https://firmroom.com/pricing,,2026-10-29
+FirmRoom,full_text_search,stated,"You can set permissions, do full text search, communicate, etc.",https://firmroom.com/document-management,,2026-10-29
+FirmRoom,custom_branding,stated,"General Settings Customize a room's name, background color, logo, and default comment types",https://firmroom.com/blog/firmroom-admin-user-guide,,2026-10-29
+FirmRoom,spreadsheet_view,stated,"FirmRoom's files and spreadsheet viewer allows viewing and analyzing in 25+ document formats, including Excel documents, in a secure way.",https://firmroom.com/virtual-data-room,,2026-10-29
+Fordata,dynamic_watermark,stated,04.Dynamic watermarks,https://fordatagroup.com/virtual-data-room/,pricing lists 'Customizable dynamic watermarks' among 'Key LITE features' (entry plan),2026-10-29
+Fordata,view_only,stated,01.Read-only mode,https://fordatagroup.com/virtual-data-room/,,2026-10-29
+Fordata,granular_permissions,stated,Customize document/user permissions and maintain control over information access,https://fordatagroup.com/virtual-data-room/,,2026-10-29
+Fordata,nda_gate,stated,"Strong passwords, required periodic password changes, auto logout, required NDA acceptance",https://fordatagroup.com/pricing/,listed under 'Every plan',2026-10-29
+Fordata,access_expiry_revoke,stated,Change file/folder permissions flexibly or block access to VDR,https://fordatagroup.com/virtual-data-room/,,2026-10-29
+Fordata,screenshot_protection,stated,06.Blocking Prt Sc key combination,https://fordatagroup.com/virtual-data-room/,,2026-10-29
+Fordata,two_factor,stated,"Two-factor authentication (2FA) using SMS, email, or an authenticator app",https://fordatagroup.com/security/,,2026-10-29
+Fordata,sso,stated,Single Sign-On (SSO) via Microsoft Entra ID — available as part of a premium package,https://fordatagroup.com/security/,premium package,2026-10-29
+Fordata,redaction,stated,Use our powerful AI Redaction tool to increase accuracy up to 90% compared to manual work.,https://fordatagroup.com/virtual-data-room/,,2026-10-29
+Fordata,qa_module,stated,"Thanks to built-in Q&A module easily manage a large number of questions from potential partners, investors",https://fordatagroup.com/virtual-data-room/,pricing: 'Q&A module for investors communication' in the plan above LITE ('Best of LITE plus'),2026-10-29
+Fordata,page_analytics,stated,Track and analyze activity (see who viewed which files and for how long),https://fordatagroup.com/virtual-data-room/,,2026-10-29
+Fordata,audit_trail,stated,"Track file history for audit purposes (uploads, changes, access permissions)",https://fordatagroup.com/virtual-data-room/,,2026-10-29
+Fordata,bulk_upload,stated,Simply drag&drop files/folders or let our team handle the uploading process and data room setup for you,https://fordatagroup.com/virtual-data-room/,,2026-10-29
+Fordata,auto_index,stated,"Accelerate documents analysis thanks to autonumbering of index, filters, tags, private notes, discussions",https://fordatagroup.com/virtual-data-room/,,2026-10-29
+Fordata,full_text_search,stated,Use advanced search options including Full Text Search,https://fordatagroup.com/virtual-data-room/,,2026-10-29
+Fordata,ai_features,stated,Empower your investors with an AI-Powered tool that translates documents in VDR into 59 languages with just one click.,https://fordatagroup.com/virtual-data-room/,,2026-10-29
+Ideals,dynamic_watermark,stated,Protect documents with personally identifiable watermarks,https://www.idealsvdr.com/users-and-permissions-management/,,2026-10-29
+Ideals,view_only,stated,A user can view files protected by watermarks in a browser.,https://helpcenter.idealsvdr.com/en/articles/7733477-available-permissions,,2026-10-29
+Ideals,granular_permissions,stated,Define roles and access at a user or group levels and revoke them at any time,https://www.idealsvdr.com/virtual-data-room-security/,help (Available permissions): 'Permissions are assigned on the group level and cannot be changed for particular users within one group'; levels apply 'to folders and supported file types',2026-10-29
+Ideals,nda_gate,stated,Set tailored NDAs for different groups to ensure legal alignment before access,https://www.idealsvdr.com/virtual-data-room-security/,pricing lists 'Custom Terms of Access / NDA' in the Core plan,2026-10-29
+Ideals,access_expiry_revoke,stated,Define date and time when user access begins and ends automatically,https://www.idealsvdr.com/virtual-data-room-security/,,2026-10-29
+Ideals,screenshot_protection,stated,"Fence View conceals documents and blocks screenshots, keeping your Ideals VDR secure",https://www.idealsvdr.com/,help: Fence view 'overlays moving stripes to limit how much is visible at once'; screen captures disabled for IRM-protected Excel downloads,2026-10-29
+Ideals,two_factor,stated,Use a one-time code sent to a phone or generated by an authenticator app,https://www.idealsvdr.com/virtual-data-room-security/,,2026-10-29
+Ideals,sso,stated,Single-sign-on integration,https://www.idealsvdr.com/virtual-data-room-pricing/,"Enterprise ('Best of Premier, plus')",2026-10-29
+Ideals,redaction,stated,AI-powered redaction,https://www.idealsvdr.com/virtual-data-room-pricing/,Core plan,2026-10-29
+Ideals,qa_module,stated,Standard Q&A management,https://www.idealsvdr.com/virtual-data-room-pricing/,Core plan,2026-10-29
+Ideals,page_analytics,stated,Monitor time spent in each document for deeper engagement insights,https://www.idealsvdr.com/reports-and-analytics/,,2026-10-29
+Ideals,audit_trail,stated,Complete audit trail meets compliance standards with full transparency.,https://www.idealsvdr.com/virtual-data-room-security/,,2026-10-29
+Ideals,bulk_upload,stated,Bulk upload and transfer documents in a matter of seconds,https://www.idealsvdr.com/document-management/,,2026-10-29
+Ideals,ai_features,stated,"Automated redaction, instant translation, and AI-powered search – our AI tools are built to simplify complexity and move deals forward, faster.",https://www.idealsvdr.com/artificial-intelligence-at-ideals/,,2026-10-29
+Ideals,esignature,stated,eSignature,https://www.idealsvdr.com/virtual-data-room-pricing/,Core plan,2026-09-21
+Ideals,custom_branding,stated,Customize your project with logo and brand colors and switch between light and dark modes,https://www.idealsvdr.com/virtual-data-room-pricing/,listed in the Enterprise column of the pricing page,2026-10-29
+Ideals,spreadsheet_view,stated,"Additionally, there is a possibility to choose one of view permissions for Excel files",https://helpcenter.idealsvdr.com/en/articles/7733477-available-permissions,,2026-10-29
+Ideals,data_residency,stated,"Industry-leading choice of secure data storage locations across Europe, Asia, Oceania, North and South America",https://www.idealsvdr.com/virtual-data-room-security/,,2026-10-29
+Ideals,public_api,stated,"Our API gateway empowers enterprise teams to automate, integrate, and future-proof critical project workflows.",https://www.idealsvdr.com/api-integrations/,pricing lists 'API integration add-on' under Enterprise,2026-10-29
+Imprima,view_only,stated,"Deal manager’s can restrict individual users/groups from viewing, printing or downloading documents or folders",https://www.imprima.com/imprima-smart-vdr,,2026-10-29
+Imprima,granular_permissions,stated,"You can set Permissions as to who can view which data quickly, easily, and granularly.",https://www.imprima.com/virtual-data-room/security,,2026-10-29
+Imprima,two_factor,stated,"Imprima's 2-factor authentication – the most up to date and secure solution, driven by an Authenticator app.",https://www.imprima.com/virtual-data-room/security,,2026-10-29
+Imprima,sso,stated,"API, SharePoint link, SSO",https://www.imprima.com,,2026-10-29
+Imprima,redaction,stated,"AI-powered, multi-lingual redaction of sensitive information, including Personally Identifiable Information (PII):",https://www.imprima.com/virtual-data-room/security,,2026-10-29
+Imprima,qa_module,stated,Our market-leading Q&A tool enables fast and efficient communication between the seller and buyer.,https://www.imprima.com,,2026-10-29
+Imprima,page_analytics,stated,monitor in real time which documents have been accessed,https://www.imprima.com/imprima-smart-vdr,,2026-10-29
+Imprima,audit_trail,stated,Live dashboards: Use pre-configured or custom reports to track activity.,https://www.imprima.com/virtual-data-room,,2026-10-29
+Imprima,bulk_upload,stated,simply Drag & Drop files and folders from your desktop into the VDR.,https://www.imprima.com/virtual-data-room,,2026-10-29
+Imprima,ai_features,stated,"Advanced AI tools for document indexing, review, redaction, translation, and Q&A.",https://www.imprima.com/virtual-data-room,,2026-10-29
+Imprima,custom_branding,stated,Resell Imprima VDR under your brand,https://www.imprima.com,,2026-10-29
+Imprima,spreadsheet_view,stated,Secure Excel Viewer Access MS Excel documents online through a native-like experience,https://www.imprima.com/business-solutions/ma-transactions,,2026-10-29
+Imprima,public_api,stated,"6. API Capabilities – Manage, download and upload documents and folders straight from your CRM system to your data room.",https://www.imprima.com/virtual-data-room,,2026-10-29
+Intralinks,dynamic_watermark,stated,printed will be stamped with a watermark containing the VDR user’s email address and the date and time the document was printed.,https://support.intralinks.com/hc/en-us/articles/9376247297435-Watermarking-PDF-and-Microsoft-Office-files-VDRPro,"help article (VDRPro): viewer identity is stated only for printed Word, Excel and PowerPoint documents; the homepage says 'Dynamic custom watermarking'",2026-10-29
+Intralinks,view_only,stated,There are additional settings that control how documents are displayed and whether they can be downloaded.,https://support.intralinks.com/hc/en-us/articles/22597430583195-Requiring-documents-to-be-viewed-in-the-browser-only-VDRPro,,2026-10-29
+Intralinks,granular_permissions,stated,Ensure the right users have access to the right documents with granular permission controls,https://www.intralinks.com/products/virtual-data-room,,2026-10-01
+Intralinks,access_expiry_revoke,stated,Access and retract documents in a single click with advanced information rights management (IRM) — even after the document is downloaded,https://www.intralinks.com/products/virtual-data-room,,2026-10-01
+Intralinks,two_factor,stated,"Risk-based, data-driven multifactor authentication (MFA) engine with channel-driven single sign-on (SSO)",https://www.intralinks.com/why-intralinks/security-trust,,2026-10-01
+Intralinks,sso,stated,"Risk-based, data-driven multifactor authentication (MFA) engine with channel-driven single sign-on (SSO)",https://www.intralinks.com/why-intralinks/security-trust,,2026-10-01
+Intralinks,redaction,stated,Reduce risk with AI-powered PII and document redaction,https://www.intralinks.com/products/virtual-data-room,,2026-10-01
+Intralinks,qa_module,stated,Leverage our powerful Q&A to bulk import questions while easily controlling priority and access levels,https://www.intralinks.com/products/virtual-data-room,,2026-10-01
+Intralinks,audit_trail,stated,Full audit trails with real-time status,https://www.intralinks.com/why-intralinks/security-trust,,2026-10-01
+Intralinks,bulk_upload,stated,"To quickly add folders and the documents and subfolders within them to your VDR, drag the folders directly from your computer into the documents list.",https://support.intralinks.com/hc/en-us/articles/9354168101531-Dragging-folders-and-their-contents-into-a-VDR-VDRPro,,2026-10-29
+Intralinks,auto_index,stated,Indexing assigns numbers to folders and their contents,https://support.intralinks.com/hc/en-us/articles/9379701876891-Folder-and-document-indexing-VDRPro,help: available 'If indexing is allowed on your VDR',2026-10-29
+Intralinks,ai_features,stated,"Link, our AI assistant, streamlines document analysis and simplifies buyer Q&A to dramatically accelerate diligence timelines.",https://www.intralinks.com/products/dealcentre/diligence,DealCentre AI,2026-10-01
+Intralinks,public_api,stated,"Intralinks RESTful Application Programming Interfaces (APIs) provide access, control and integration with Intralinks core platform services.",https://support.intralinks.com/hc/en-us/articles/16949786103963-Getting-access-to-Intralinks-APIs-VDRPro-VIA-Pro-FundCentre-Reporting,access by request via the API Request Questionnaire,2026-10-29
+Mage,dynamic_watermark,stated,"Stamp each page with the viewer's email, IP, and time.",https://www.magelegal.com/dataroom,,2026-10-29
+Mage,granular_permissions,stated,"Invite investors, advisors, and counsel with personalized links scoped to the room, a folder, or a single document.",https://www.magelegal.com/dataroom,,2026-10-29
+Mage,nda_gate,stated,Click-through agreement before any document opens.,https://www.magelegal.com/dataroom,,2026-10-29
+Mage,page_analytics,stated,"Engagement, for your eyes only: who opened the room, which documents they read, and how far they got.",https://www.magelegal.com/dataroom,,2026-10-29
+Mage,audit_trail,stated,a signed PDF in the audit trail,https://www.magelegal.com/dataroom,,2026-10-29
+Mage,bulk_upload,stated,"drag in files and folders, drop a zip, sync your cloud drive, or let your AI agent push them.",https://www.magelegal.com/dataroom,,2026-10-29
+Mage,auto_index,stated,"numbered automatically, exported to XLSX",https://www.magelegal.com/dataroom,,2026-10-29
+Mage,ai_features,stated,AI-Powered Transactional Diligence,https://www.magelegal.com,,2026-10-29
+Mage,public_api,stated,"Push documents with the Mage command-line tool or the API, or hand the command to your AI agent.",https://www.magelegal.com/dataroom,,2026-10-29
+Papermark,dynamic_watermark,stated,Dynamic watermark,https://www.papermark.com/pricing,"Data Rooms plan (listed under 'Everything in Business, plus:')",2026-10-29
+Papermark,view_only,stated,Allow viewing only or enable downloads based on your requirements.,https://www.papermark.com/security,,2026-10-29
+Papermark,granular_permissions,stated,Granular file level permissions,https://www.papermark.com/pricing,Data Rooms plan,2026-10-29
+Papermark,nda_gate,stated,NDA and Agreements Require NDA signing before access,https://www.papermark.com/data-room,'NDA agreements' listed under Data Rooms plan,2026-10-29
+Papermark,access_expiry_revoke,stated,"Set expiry dates, password protection, and email verification",https://www.papermark.com/data-room,,2026-10-29
+Papermark,screenshot_protection,stated,Screenshot Protection Blur content on screen capture attempts,https://www.papermark.com/data-room,Business plan,2026-10-29
+Papermark,two_factor,stated,2FA & SSO,https://www.papermark.com/data-room,,2026-09-21
+Papermark,sso,stated,"Every room ships with SSO, granular permissions, dynamic watermarking, NDA gating, audit logs, IP allow-listing, end-to-end encryption and full data lifecycle controls",https://www.papermark.com,,2026-10-29
+Papermark,redaction,stated,Redaction Black out text and images before sharing,https://www.papermark.com/data-room,,2026-10-29
+Papermark,qa_module,stated,Q&A Module with Permissions Enable Q&A functionality with custom permissions,https://www.papermark.com/data-room,,2026-10-29
+Papermark,page_analytics,stated,Time spent on each page,https://www.papermark.com/pricing,,2026-10-29
+Papermark,audit_trail,stated,Audit Log for Viewers Track all viewer activities,https://www.papermark.com/data-room,,2026-10-29
+Papermark,bulk_upload,stated,Drag and Drop Editor Easy document upload with drag and drop,https://www.papermark.com/data-room,,2026-10-29
+Papermark,auto_index,stated,every document and folder in your data room is automatically assigned a hierarchical index number based on its position.,https://www.papermark.com/help/article/enable-index-generation-data-room,,2026-10-29
+Papermark,ai_features,stated,AI Data Room Copilot,https://www.papermark.com,,2026-10-29
+Papermark,custom_branding,stated,Custom domain for data rooms,https://www.papermark.com/pricing,Custom branding on Pro; custom domain for data rooms on Data Rooms plan,2026-10-29
+Papermark,spreadsheet_view,stated,Papermark's Advanced Excel Mode allows you to share spreadsheets while maintaining advanced Excel functionality and interactivity.,https://www.papermark.com/help/article/excel-advanced-mode,Advanced mode features listed as 'Available on Business plan and higher',2026-10-29
+Papermark,data_residency,stated,Region Selection Choose your preferred hosting region via Enterprise plan,https://www.papermark.com/security,Enterprise plan,2026-10-29
+Papermark,public_api,stated,"API, CLI and MCP Server 57 operations for programmatic data rooms",https://www.papermark.com/data-room,"'MCP, API, CLI' listed under Business plan",2026-10-29
+Peony,dynamic_watermark,stated,Dynamic watermark Viewer email + IP overlaid on every page. Data Room+,https://www.peony.ink/docs/getting-started/permissions-and-security-settings,Data Room tier and up,2026-10-29
+Peony,view_only,stated,View / Download link-level defaults are available on lower tiers.,https://www.peony.ink/docs/getting-started/permissions-and-security-settings,link-level View and Download defaults on lower tiers; per-file permissions Data Room tier and up,2026-10-29
+Peony,granular_permissions,stated,Granular per-folder and per-file permissions — and the Upload level — need Data Room+.,https://www.peony.ink/docs/getting-started/permissions-and-security-settings,Data Room tier and up,2026-10-29
+Peony,nda_gate,stated,"Upload a PDF for acknowledgment or select a template for e-signature. Business+, e-signature Data Room+",https://www.peony.ink/docs/getting-started/permissions-and-security-settings,Business tier and up; e-signature template Data Room tier and up,2026-10-29
+Peony,access_expiry_revoke,stated,Set links to expire after a date or number of views — access ends automatically.,https://www.peony.ink/features,,2026-10-29
+Peony,screenshot_protection,stated,Advanced reduces the capturable area rather than guaranteeing a fully blank capture.,https://www.peony.ink/docs/features/security/screenshot-protection,screenshot protection on Business tier and up; Screenshield Data Room tier and up,2026-10-29
+Peony,sso,stated,"OAuth SSO (Google & Microsoft) Sign in with Google Workspace or Microsoft 365. For SAML/Okta/Azure AD SSO, see Enterprise.",https://www.peony.ink/pricing,OAuth SSO on Deal Team; SAML/Okta/Azure AD on Enterprise,2026-10-29
+Peony,redaction,stated,Advanced Redaction,https://www.peony.ink/pricing,Deal Team,2026-10-29
+Peony,qa_module,stated,Built-in e-signatures and structured Q&A workflows,https://www.peony.ink,,2026-10-29
+Peony,page_analytics,stated,"Page-by-page analytics See exactly which page each visitor viewed, how long they spent, and where they dropped off.",https://www.peony.ink/pricing,,2026-10-29
+Peony,audit_trail,stated,"NDA gating, granular permissions, watermarks, screenshot blocking, and detailed audit logs on Data Room",https://www.peony.ink,Data Room,2026-10-29
+Peony,bulk_upload,stated,Organize with folders and subfolders. Drag-and-drop bulk upload.,https://www.peony.ink/pricing,,2026-10-29
+Peony,auto_index,stated,"Index documents, which adds numbered prefixes so long rooms stay easy to scan",https://www.peony.ink/docs/features/ai/ai-auto-indexing,Data Room plan and above (docs: 'Indexing is a Data Room ($52/admin/mo) plan feature and above'),2026-10-29
+Peony,full_text_search,stated,Full-text search across every document with OCR for scanned files and automatic classification.,https://www.peony.ink/features,,2026-10-29
+Peony,ai_features,stated,"AI scans every page for PII, customer names, financial figures, and sensitive terms — then suggests redactions so nothing slips through.",https://www.peony.ink/features,,2026-10-29
+Peony,esignature,stated,Built-in e-signatures and structured Q&A workflows,https://www.peony.ink,,2026-10-29
+Peony,custom_branding,stated,"Custom logo and welcome message Business+, custom domain Data Room+",https://www.peony.ink/docs/getting-started/permissions-and-security-settings,Business tier and up; custom domain Data Room tier and up,2026-10-29
+Peony,spreadsheet_view,stated,The investor opens the link and the workbook renders as a real spreadsheet,https://www.peony.ink/use-cases/share-financial-model,,2026-10-29
+Peony,data_residency,stated,Custom data residency (e.g. EU server) Pin your data to a specific region or jurisdiction,https://www.peony.ink/pricing,Enterprise,2026-10-29
+SecureDocs (Onit),view_only,stated,View Only/No Downloads Options,https://www.securedocs.com/help/training-webinar-security-feature-overview,,2026-10-29
+SecureDocs (Onit),granular_permissions,stated,"Granular user permissions, watermarking, customizable NDAs, and an exportable activity log make it easy to manage sensitive information confidently.",https://www.onit.com/products/clm/securedocs/,,2026-10-29
+SecureDocs (Onit),nda_gate,stated,You must agree to the terms set forth by the site administrator. Check the box to agree to the terms of service,https://www.onit.com/products/clm/securedocs/,,2026-10-29
+SecureDocs (Onit),two_factor,stated,"Permission-based user roles, customizable NDAs, two-factor authentication, encryption, and AWS data centers are some of the measures we take",https://www.onit.com/products/clm/securedocs/,,2026-10-29
+SecureDocs (Onit),sso,stated,Single Sign-On (SSO) using the SAML 2.0 standard enables easy password management and eliminates the need to remember multiple logins.,https://www.onit.com/products/clm/securedocs/,,2026-10-29
+SecureDocs (Onit),qa_module,stated,"Audit trail reporting, activity alerts, dashboards, and Q&A provide the visibility you need to gauge buyer or investor interest.",https://www.onit.com/products/clm/securedocs/,,2026-10-29
+SecureDocs (Onit),page_analytics,stated,"Your SecureDocs customizable dashboard lets you filter activity by user, role, or group, document uploads/downloads, and document views.",https://www.onit.com/products/clm/securedocs/,,2026-10-29
+SecureDocs (Onit),audit_trail,stated,Track activity in your secure data room with audit trail reporting.,https://www.onit.com/products/clm/securedocs/,,2026-10-29
+SecureDocs (Onit),bulk_upload,stated,Documents and folders can be uploaded by drag and drop.,https://www.onit.com/products/clm/securedocs/,,2026-10-29
+SecureDocs (Onit),esignature,stated,Click ‘Send’ and the document will be routed to the appropriate parties for signature.,https://www.onit.com/products/clm/securedocs/,,2026-10-29
+SecureDocs (Onit),spreadsheet_view,stated,"From the 'Documents' tab, click on the title of a Word, Excel, PowerPoint or PDF document.",https://www.securedocs.com/help/view-a-document,,2026-10-29
+SecureDocs (Onit),data_residency,stated,"physically located in the United States, Ireland, and Germany, giving you the choice to have your data hosted in the U.S. or Europe.",https://www.onit.com/products/clm/securedocs/,,2026-10-29
+ShareVault,dynamic_watermark,stated,"Customizable Dynamic Watermarking – Watermarks pages with user’s identity, timestamp & IP address",https://sharevault.com/pricing/,Listed in Express; '*IP address not included in ShareVault Express watermarking',2026-10-29
+ShareVault,view_only,stated,"Disable Print, Save & Copy – Prevent unauthorized sharing of content",https://sharevault.com/pricing/,,2026-10-29
+ShareVault,granular_permissions,stated,Granular Access Control – Provides fine-grained user / group access permissions,https://sharevault.com/pricing/,,2026-10-29
+ShareVault,nda_gate,stated,ShareVault’s clickwrap-compliant confidentiality notice generates a legally-enforceable audit trail for compliance,https://sharevault.com/features/,'Offline Viewing & Clickwrap Compliance' listed under Enterprise,2026-10-29
+ShareVault,access_expiry_revoke,stated,Configurable Expiration – Set relative or absolute file expiration dates,https://sharevault.com/pricing/,"'Q & A, Scheduled Actions & Expirations' listed under Pro",2026-10-29
+ShareVault,screenshot_protection,stated,"Screen Capture Blocking – Prevents screenshots, screen recording & screen sharing",https://sharevault.com/pricing/,,2026-10-29
+ShareVault,two_factor,stated,Two Factor Authentication – For streamlined bank-grade user authentication,https://sharevault.com/pricing/,,2026-10-29
+ShareVault,sso,stated,"SSO, SIEM integration & available API",https://sharevault.com/pricing/,Enterprise,2026-10-29
+ShareVault,redaction,stated,Redaction – Permanently scrub sensitive content using targeted manual selection or automated term search.,https://sharevault.com/pricing/,,2026-10-29
+ShareVault,qa_module,stated,Q & A Module – Users can ask easily questions and get answers from your team,https://sharevault.com/pricing/,Pro,2026-10-29
+ShareVault,page_analytics,stated,Page Monitoring – Accurately track user viewing activity down to the page level,https://sharevault.com/pricing/,,2026-10-29
+ShareVault,audit_trail,stated,Comprehensive Activity Logging – Record all user activity for 100% auditability,https://sharevault.com/pricing/,,2026-10-29
+ShareVault,bulk_upload,stated,- Drag & Drop Bulk Uploading,https://sharevault.com/features/,,2026-10-29
+ShareVault,auto_index,stated,Index Auto-Numbering – Automates the numbering of your hierarchical index,https://sharevault.com/pricing/,,2026-10-29
+ShareVault,full_text_search,stated,OCR (Optical Character Recognition) – Makes scanned & image PDFs text-searchable,https://sharevault.com/pricing/,,2026-10-29
+ShareVault,ai_features,stated,"AI Redaction – Automatically detect & redact PII or PHI to sanitize documents, saving hours of manual work.",https://sharevault.com/pricing/,,2026-10-29
+ShareVault,esignature,stated,"Add eSignature workflows directly with our Docusign connector, all with enterprise-grade security.",https://sharevault.com,DocuSign integration listed under Pro,2026-10-29
+ShareVault,custom_branding,stated,"Custom Branding – Branded login page, custom subdomain and logo",https://sharevault.com/pricing/,,2026-10-29
+ShareVault,spreadsheet_view,stated,Web Spreadsheet Viewer – Display Excel spreadsheets securely in any browser,https://sharevault.com/pricing/,,2026-10-29
+ShareVault,data_residency,stated,Choose where your data lives—from the U.S. to Europe and beyond. We support local storage to meet regional compliance without compromise.,https://sharevault.com/virtual-data-room-data-residency/,,2026-10-29
+ShareVault,public_api,stated,RESTful API (Application Program Interface),https://sharevault.com/pricing/,"'SSO, SIEM integration & available API' listed under Enterprise",2026-10-29
+SmartRoom,view_only,stated,"Restrict view, print, save, and modify rights for any user down to the document level.",https://smartroom.com/products/smartroom-virtual-data-room/,,2026-10-29
+SmartRoom,granular_permissions,stated,"Restrict view, print, save, and modify rights for any user down to the document level.",https://smartroom.com/products/smartroom-virtual-data-room/,,2026-10-29
+SmartRoom,nda_gate,stated,Advanced Access Agreements A solution to complex compliance challenges Enables the application of custom confidentiality agreements without creating separate rooms.,https://smartroom.com/2024-product-updates/,,2026-10-29
+SmartRoom,access_expiry_revoke,stated,Revoke access to documents even after they have been downloaded by end users.,https://smartroom.com/products/smartroom-virtual-data-room/,,2026-10-29
+SmartRoom,redaction,stated,Automatically apply redactions to keywords and various data patterns within documents.,https://smartroom.com/products/smartroom-virtual-data-room/,,2026-10-29
+SmartRoom,qa_module,stated,Accelerate due diligence by centralizing your entire Q&A workflow within SmartRoom.,https://smartroom.com/products/smartroom-virtual-data-room/,,2026-10-29
+SmartRoom,page_analytics,stated,Enhanced view tracking and updated reporting metrics to give you deeper insights into document activity.,https://smartroom.com/2024-product-updates/,,2026-10-29
+SmartRoom,audit_trail,stated,"Customize, schedule, and drill down reports to monitor & analyze all data room activity.",https://smartroom.com/products/smartroom-virtual-data-room/,,2026-10-29
+SmartRoom,ai_features,stated,AI for M&A,https://smartroom.com,,2026-09-21
+SmartRoom,esignature,stated,Send and save NDA’s and electronic contract signatures directly within SmartRoom.,https://smartroom.com/products/smartroom-virtual-data-room/,,2026-10-29
+SmartRoom,public_api,stated,SmartRoom’s accessible API allows you to connect other applications to accelerate workflow even further.,https://smartroom.com,,2026-10-29
+Virtual Vaults,view_only,stated,Controlled sharing You decide which users can view or download documents in your data room.,https://www.virtualvaults.com/feature-list,,2026-10-29
+Virtual Vaults,granular_permissions,stated,Permissions to document level,https://www.virtualvaults.com/data-room-pricing,,2026-10-29
+Virtual Vaults,two_factor,stated,"Prevent an account takeover , the no. 1 security problem, with multi-factor authentication as our standard.",https://www.virtualvaults.com,,2026-10-29
+Virtual Vaults,redaction,stated,"Yes, redaction is available in our deal preparation platform,",https://www.virtualvaults.com/data-room-pricing,"Workspaces (deal preparation platform), per the pricing FAQ",2026-10-29
+Virtual Vaults,qa_module,stated,The complex Q&A-process made straightforward with the user-friendly question and answer module.,https://www.virtualvaults.com/data-room,"Plans list 'Q&A basic', 'Q&A standard', 'Q&A advanced'",2026-10-29
+Virtual Vaults,page_analytics,stated,Buyer engagement In your data room assess the behaviour of buyers on document activity and logins.,https://www.virtualvaults.com/feature-list,,2026-10-29
+Virtual Vaults,audit_trail,stated,A full audit trail of your disclosed data and all relevant reports,https://www.virtualvaults.com,,2026-10-29
+Virtual Vaults,bulk_upload,stated,Mass upload,https://www.virtualvaults.com/data-room-pricing,,2026-09-21
+Virtual Vaults,ai_features,stated,✨AI-Redaction Assistant,https://www.virtualvaults.com,,2026-10-29
+Virtual Vaults,custom_branding,stated,Personal branding,https://www.virtualvaults.com/data-room-pricing,,2026-10-29
+Virtual Vaults,spreadsheet_view,stated,"Buyers can view and edit Excel files natively online; they make forecasts and analyses with up-to-date figures, you keep your data in safe protection.",https://www.virtualvaults.com/data-room,,2026-10-29
+Virtual Vaults,data_residency,stated,Choose storage location,https://www.virtualvaults.com/data-room-pricing,,2026-10-29
+Virtual Vaults,public_api,stated,Virtual Vaults API,https://www.virtualvaults.com,,2026-10-29
