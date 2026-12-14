@@ -1,7 +1,7 @@
 {
  "name": "deal-cost-index",
  "title": "Deal Cost Index: professional fees on US transactions",
- "version": "2026.12.2",
+ "version": "2026.12.3",
  "description": "Fees paid to financial advisors, fairness-opinion providers, underwriters, placement agents, restructuring professionals and virtual data room vendors on US transactions, compiled from 2023\u20132026 SEC and court filings, published surveys and vendor price lists. Every row keeps a link to its source. It measures professional fees, not purchase prices, valuation multiples or financing costs.",
  "homepage": "https://dealcostindex.com/",
  "licenses": [
@@ -18,7 +18,7 @@
    "path": "https://dealcostindex.com/"
   }
  ],
- "created": "2026-12-13",
+ "created": "2026-12-14",
  "resources": [
   {
    "name": "ma_advisor_fees",
@@ -570,7 +570,7 @@
    "format": "csv",
    "mediatype": "text/csv",
    "description": "Published survey, market-report and firm-price benchmarks for deal costs not disclosed in filings.",
-   "rows": 132,
+   "rows": 152,
    "sources": [
     {
      "title": "Deal Cost Index",
@@ -1025,7 +1025,7 @@
    "path": "data/vdr_scenarios.csv",
    "format": "csv",
    "mediatype": "text/csv",
-   "description": "Fixed data room budget examples and use-case rooms computed with the site's pricing rules (data version 2026.12.2): inputs, plan chosen, billed months, units, totals, conversion rate, limits not checked and source.",
+   "description": "Fixed data room budget examples and use-case rooms computed with the site's pricing rules (data version 2026.12.3): inputs, plan chosen, billed months, units, totals, conversion rate, limits not checked and source.",
    "rows": 1400,
    "sources": [
     {

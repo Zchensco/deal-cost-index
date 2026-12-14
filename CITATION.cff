@@ -2,13 +2,13 @@ cff-version: 1.2.0
 message: "If you use this data, please cite it as below."
 type: dataset
 title: "Deal Cost Index: professional fees on US transactions"
-version: "2026.12.2"
-date-released: 2026-12-13
+version: "2026.12.3"
+date-released: 2026-12-14
 authors:
   - name: "Deal Cost Index"
-doi: 10.5281/zenodo.25144021
+doi: 10.5281/zenodo.25144020
 license: CC-BY-4.0
 url: "https://dealcostindex.com/"
-repository-artifact: "https://dealcostindex.com/data/export/releases/2026.12.2/"
+repository-artifact: "https://dealcostindex.com/data/export/releases/2026.12.3/"
 abstract: "Fees paid to financial advisors, fairness-opinion providers, underwriters, placement agents, restructuring professionals and virtual data room vendors on US transactions, compiled from 2023–2026 SEC and court filings, published surveys and vendor price lists. Every row keeps a link to its source. It measures professional fees, not purchase prices, valuation multiples or financing costs."
 keywords: [M&A advisor fees, investment banking fees, IPO costs, underwriting spread, placement agent fees, Chapter 11 fees, virtual data room pricing]

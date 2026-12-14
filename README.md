@@ -8,14 +8,14 @@ size_categories: [1K<n<10K]
 
 # Deal Cost Index: professional fees on US transactions
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25144021.svg)](https://doi.org/10.5281/zenodo.25144021)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25144020.svg)](https://doi.org/10.5281/zenodo.25144020)
 
-Archived on Zenodo: https://doi.org/10.5281/zenodo.25144021 (all versions: https://doi.org/10.5281/zenodo.25144020).
+Archived on Zenodo: https://doi.org/10.5281/zenodo.25144020 (all versions).
 
 Fees paid to financial advisors, fairness-opinion providers, underwriters, placement agents, restructuring professionals and virtual data room vendors on US transactions, compiled from 2023–2026 SEC and court filings, published surveys and vendor price lists. Every row keeps a link to its source. It measures professional fees, not purchase prices, valuation multiples or financing costs.
 
 - Website and method: https://dealcostindex.com/ · https://dealcostindex.com/methodology.html
-- Data version: **2026.12.2**, released 2026-12-13. The same files are kept unchanged at https://dealcostindex.com/data/export/releases/2026.12.2/
+- Data version: **2026.12.3**, released 2026-12-14. The same files are kept unchanged at https://dealcostindex.com/data/export/releases/2026.12.3/
 - Licence: CC BY 4.0. Quoted text and figures remain those of the filings, vendors and publications cited in each row.
 
 ## Files
@@ -30,18 +30,18 @@ Fees paid to financial advisors, fairness-opinion providers, underwriters, place
 | [`placement_fees_by_segment.csv`](data/placement_fees_by_segment.csv) | 259 | Placement agent commissions plus finders' fees as a % of amount sold, SEC Form D 2023Q1–2026Q2. '*' means all values. Percentiles only where 5+ raises paid a fee. | [capital-raise-fees.html](https://dealcostindex.com/capital-raise-fees.html) |
 | [`placement_agents.csv`](data/placement_agents.csv) | 178 | Broker-dealers named in Form D Item 12 with five or more fee-paying raises, 2023Q1–2026Q2. | [capital-raise-fees.html](https://dealcostindex.com/capital-raise-fees.html) |
 | [`chapter11_retention_terms.csv`](data/chapter11_retention_terms.csv) | 96 | Retention terms of debtor professionals in US Chapter 11 cases filed 2023–2026, from court filings. | [restructuring-fees.html](https://dealcostindex.com/restructuring-fees.html) |
-| [`benchmarks.csv`](data/benchmarks.csv) | 132 | Published survey, market-report and firm-price benchmarks for deal costs not disclosed in filings. | [diligence-insurance.html](https://dealcostindex.com/diligence-insurance.html) |
+| [`benchmarks.csv`](data/benchmarks.csv) | 152 | Published survey, market-report and firm-price benchmarks for deal costs not disclosed in filings. | [diligence-insurance.html](https://dealcostindex.com/diligence-insurance.html) |
 | [`advisor_tier_lists.csv`](data/advisor_tier_lists.csv) | 639 | Public lists used to group investment banks, law firms and audit firms into tiers. | [providers.html](https://dealcostindex.com/providers.html) |
 | [`data_room_vendors.csv`](data/data_room_vendors.csv) | 25 | Virtual data room vendors: self-description, pricing-page state, pricing unit, security certifications each vendor states, ownership, founding, HQ, official profile links, the use cases and customers each vendor states, and four buyer-fit facts, as published by each vendor (profile fields checked 2026-09-13/14; use-case, customer and buyer-fit fields checked 2026-09-16; pricing-page state as last read successfully between 2026-10-01 and 2026-12-07). | [vdr.html](https://dealcostindex.com/vdr.html) |
 | [`vdr_plans.csv`](data/vdr_plans.csv) | 164 | Data room plans each vendor lists on its own site: price, currency, billing, billable unit, seat and storage caps, published extras and the page each comes from. | [vdr.html](https://dealcostindex.com/vdr.html) |
 | [`vdr_observations.csv`](data/vdr_observations.csv) | 25 | What each data room vendor's own site states about pricing: disclosure state, pages checked, date of the last successful check, and any third-party estimate kept for quote-only vendors with its source. | [vdr.html](https://dealcostindex.com/vdr.html) |
 | [`vdr_features.csv`](data/vdr_features.csv) | 360 | Data room features each vendor states on its own website, from a fixed list of 21 checked for every vendor (2026-09-21): one row per feature a vendor states, with the vendor's own words and the page. A feature absent for a vendor means its pages checked did not state it, not that the product lacks it. | [](https://dealcostindex.com/) |
-| [`vdr_scenarios.csv`](data/vdr_scenarios.csv) | 1,400 | Fixed data room budget examples and use-case rooms computed with the site's pricing rules (data version 2026.12.2): inputs, plan chosen, billed months, units, totals, conversion rate, limits not checked and source. | [vdr.html](https://dealcostindex.com/vdr.html) |
+| [`vdr_scenarios.csv`](data/vdr_scenarios.csv) | 1,400 | Fixed data room budget examples and use-case rooms computed with the site's pricing rules (data version 2026.12.3): inputs, plan chosen, billed months, units, totals, conversion rate, limits not checked and source. | [vdr.html](https://dealcostindex.com/vdr.html) |
 | [`ma_engagement_terms.csv`](data/ma_engagement_terms.csv) | 10 | How often a US merger proxy or tender-offer statement mentions each term of the financial advisor's engagement, over 660 filings read from EDGAR. A share is a share of filings whose text contains that language; a proxy summarises the engagement letter rather than reproducing it, so a term that is not mentioned is not a term that does not exist. Selectors: tools/research/fetch_engagement_terms.py. | [](https://dealcostindex.com/) |
 
 ## Cite
 
-Deal Cost Index, <file name>, data version 2026.12.2, CC BY 4.0, https://dealcostindex.com/
+Deal Cost Index, <file name>, data version 2026.12.3, CC BY 4.0, https://dealcostindex.com/
 
 ## Limits
 
