@@ -8,9 +8,9 @@ size_categories: [1K<n<10K]
 
 # Deal Cost Index: professional fees on US transactions
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25144020.svg)](https://doi.org/10.5281/zenodo.25144020)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25199840.svg)](https://doi.org/10.5281/zenodo.25199840)
 
-Archived on Zenodo: https://doi.org/10.5281/zenodo.25144020 (all versions).
+Archived on Zenodo: https://doi.org/10.5281/zenodo.25199840 (all versions: https://doi.org/10.5281/zenodo.25144020).
 
 Fees paid to financial advisors, fairness-opinion providers, underwriters, placement agents, restructuring professionals and virtual data room vendors on US transactions, compiled from 2023–2026 SEC and court filings, published surveys and vendor price lists. Every row keeps a link to its source. It measures professional fees, not purchase prices, valuation multiples or financing costs.
 

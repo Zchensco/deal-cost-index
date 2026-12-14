@@ -6,7 +6,7 @@ version: "2026.12.3"
 date-released: 2026-12-14
 authors:
   - name: "Deal Cost Index"
-doi: 10.5281/zenodo.25144020
+doi: 10.5281/zenodo.25199840
 license: CC-BY-4.0
 url: "https://dealcostindex.com/"
 repository-artifact: "https://dealcostindex.com/data/export/releases/2026.12.3/"
