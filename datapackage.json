@@ -1,8 +1,8 @@
 {
  "name": "deal-cost-index",
  "title": "Deal Cost Index: professional fees on US transactions",
- "version": "2026.12.3",
- "description": "Fees paid to financial advisors, fairness-opinion providers, underwriters, placement agents, restructuring professionals and virtual data room vendors on US transactions, compiled from 2023\u20132026 SEC and court filings, published surveys and vendor price lists. Every row keeps a link to its source. It measures professional fees, not purchase prices, valuation multiples or financing costs.",
+ "version": "2026.12.8",
+ "description": "Professional fees for financial advisors, fairness opinions, underwriters, auditors, law firms, placement agents, restructuring professionals and virtual data rooms, taken or computed from SEC and court filings, published surveys and vendor price lists. Each row for a filing, court case, survey or vendor links to its source; the placement-fee files are computed from the SEC's Form D data sets and carry no link per row. The subject is professional fees, not purchase prices, valuation multiples or financing costs.",
  "homepage": "https://dealcostindex.com/",
  "licenses": [
   {
@@ -18,15 +18,15 @@
    "path": "https://dealcostindex.com/"
   }
  ],
- "created": "2026-12-14",
+ "created": "2026-12-23",
  "resources": [
   {
    "name": "ma_advisor_fees",
    "path": "data/ma_advisor_fees.csv",
    "format": "csv",
    "mediatype": "text/csv",
-   "description": "Financial advisor fees disclosed in US merger proxies (DEFM14A) and tender-offer statements (SC 14D9), 2023\u20132026. Quote is the sentence stating the fee. Contingent fee is the part payable only if the deal closes, kept only where the quote states it or states the total and the other part.",
-   "rows": 819,
+   "description": "Financial advisor fees disclosed in US merger proxies (DEFM14A) and Schedule 14D-9 statements (SC 14D9), 2023\u20132026. Quote is the sentence stating the fee. Contingent fee is the part payable only if the deal closes, kept only where the quote states it or states the total and the other part.",
+   "rows": 1200,
    "sources": [
     {
      "title": "Deal Cost Index",
@@ -53,6 +53,10 @@
      },
      {
       "name": "industry",
+      "type": "string"
+     },
+     {
+      "name": "industry_group",
       "type": "string"
      },
      {
@@ -115,12 +119,12 @@
    "path": "data/annual_audit_fees.csv",
    "format": "csv",
    "mediatype": "text/csv",
-   "description": "Audit fees billed by each company's independent accountant, one row per company and fiscal year (2022\u20132025), from the fee tables in its proxy statements (DEF 14A), with that calendar year's revenue from the company's XBRL filings. Where two proxies report the same year, the later one is used. Total is given only where the four fee categories add up to the printed total.",
-   "rows": 9498,
+   "description": "Audit fees billed by each company's independent accountant, one row per company and fiscal year (2022\u20132025), from the fee tables or sentences in its proxy statements (DEF 14A), with that calendar year's revenue from the company's XBRL filings. Where two proxies report the same year, the later one is used, unless only the earlier one could be read. Total is given only where the four fee categories add up to the printed total.",
+   "rows": 9421,
    "sources": [
     {
      "title": "Deal Cost Index",
-     "path": "https://dealcostindex.com/"
+     "path": "https://dealcostindex.com/accounting-fees.html"
     }
    ],
    "schema": {
@@ -177,12 +181,12 @@
    "path": "data/ma_transaction_expenses.csv",
    "format": "csv",
    "mediatype": "text/csv",
-   "description": "Estimated fees and expenses of US mergers as itemized in the merger proxy (DEFM14A), 2023\u20132026: financial advisory, legal, accounting, printing and solicitation, filing fees and other. Kept only where the items add up to the stated total. Where the proxy combines legal and accounting fees in one line, they stay combined.",
+   "description": "Estimated fees and expenses of US mergers as itemized in the merger proxy (DEFM14A), 2023\u20132026: financial advisory, legal, accounting, printing and solicitation, filing fees and other. Kept only where the items add up to the stated total, to within $5. Where the proxy combines legal and accounting fees, or financial and accounting advisory fees, in one line, they stay combined and the note says so.",
    "rows": 41,
    "sources": [
     {
      "title": "Deal Cost Index",
-     "path": "https://dealcostindex.com/"
+     "path": "https://dealcostindex.com/ma-advisor-fees.html"
     }
    ],
    "schema": {
@@ -246,6 +250,10 @@
      {
       "name": "source_url",
       "type": "string"
+     },
+     {
+      "name": "note",
+      "type": "string"
      }
     ]
    }
@@ -255,12 +263,12 @@
    "path": "data/law_firm_engagements.csv",
    "format": "csv",
    "mediatype": "text/csv",
-   "description": "Every appearance of a law firm in the IPO, M&A and Chapter 11 records: the role, the company or case, the date and size, and an amount only where one is disclosed (the IPO issuer's estimated legal expenses; the partner hourly rate range in a Chapter 11 retention application). M&A filings name counsel but do not disclose counsel fees.",
-   "rows": 1265,
+   "description": "Every appearance of a law firm in the IPO, M&A and Chapter 11 records: the role, the company or case, the date and size, and an amount only where one is disclosed (the IPO issuer's estimated legal expenses; the partner hourly rate range in a Chapter 11 retention application). M&A filings name counsel but rarely state what counsel is paid; the legal line of the proxies that itemize their expenses is in ma_transaction_expenses.csv.",
+   "rows": 1439,
    "sources": [
     {
      "title": "Deal Cost Index",
-     "path": "https://dealcostindex.com/"
+     "path": "https://dealcostindex.com/legal-fees.html"
     }
    ],
    "schema": {
@@ -321,8 +329,8 @@
    "path": "data/ipo_costs.csv",
    "format": "csv",
    "mediatype": "text/csv",
-   "description": "US operating-company IPOs priced 2023\u20132026: underwriting spread from the final prospectus and itemized offering expenses from the last S-1/F-1 before pricing.",
-   "rows": 502,
+   "description": "US operating-company IPOs priced 2023\u20132026: underwriting spread from the final prospectus and itemized offering expenses from the last S-1/F-1 before pricing. One row per company; resale registrations, direct listings and later offerings are left out.",
+   "rows": 446,
    "sources": [
     {
      "title": "Deal Cost Index",
@@ -407,8 +415,8 @@
    "path": "data/placement_fees_by_segment.csv",
    "format": "csv",
    "mediatype": "text/csv",
-   "description": "Placement agent commissions plus finders' fees as a % of amount sold, SEC Form D 2023Q1\u20132026Q2. '*' means all values. Percentiles only where 5+ raises paid a fee.",
-   "rows": 259,
+   "description": "Placement agent commissions plus finders' fees as a % of amount sold, SEC Form D 2023Q1\u20132026Q3. '*' means all values. raises_with_fee counts every raise that reported a fee; raises_in_fee_sample counts those whose fee is above 0% and at most 20% of the amount sold, which the percentiles use. Percentiles only where 5+ raises are in the sample.",
+   "rows": 260,
    "sources": [
     {
      "title": "Deal Cost Index",
@@ -438,6 +446,10 @@
       "type": "string"
      },
      {
+      "name": "raises_in_fee_sample",
+      "type": "string"
+     },
+     {
       "name": "fee_pct_p25",
       "type": "string"
      },
@@ -457,8 +469,8 @@
    "path": "data/placement_agents.csv",
    "format": "csv",
    "mediatype": "text/csv",
-   "description": "Broker-dealers named in Form D Item 12 with five or more fee-paying raises, 2023Q1\u20132026Q2.",
-   "rows": 178,
+   "description": "Firms named in Form D Item 12 (Sales Compensation) on five or more raises with a reported fee above 0% and at most 20% of the amount sold, 2023Q1\u20132026Q3. A raise is counted under the associated broker-dealer where the form lists one, and otherwise under the recipient; names without a company word such as LLC, Inc or Securities, mostly individuals, are left out.",
+   "rows": 191,
    "sources": [
     {
      "title": "Deal Cost Index",
@@ -681,7 +693,7 @@
    "path": "data/data_room_vendors.csv",
    "format": "csv",
    "mediatype": "text/csv",
-   "description": "Virtual data room vendors: self-description, pricing-page state, pricing unit, security certifications each vendor states, ownership, founding, HQ, official profile links, the use cases and customers each vendor states, and four buyer-fit facts, as published by each vendor (profile fields checked 2026-09-13/14; use-case, customer and buyer-fit fields checked 2026-09-16; pricing-page state as last read successfully between 2026-10-01 and 2026-12-07).",
+   "description": "Virtual data room vendors: self-description, pricing-page state, pricing unit, security certifications each vendor states, ownership, founding, HQ, profile links, the use cases and customers each vendor states, and four buyer-fit facts. Most come from each vendor's own site; ownership, founding and HQ can also come from filings, announcements or third-party profiles (fit_checked gives the date for the use-case, customer and buyer-fit fields, situations_checked the date for the stated situations; pricing-page state as last read successfully between 2026-10-01 and 2026-12-23).",
    "rows": 25,
    "sources": [
     {
@@ -812,7 +824,7 @@
    "format": "csv",
    "mediatype": "text/csv",
    "description": "Data room plans each vendor lists on its own site: price, currency, billing, billable unit, seat and storage caps, published extras and the page each comes from.",
-   "rows": 164,
+   "rows": 166,
    "sources": [
     {
      "title": "Deal Cost Index",
@@ -979,12 +991,12 @@
    "path": "data/vdr_features.csv",
    "format": "csv",
    "mediatype": "text/csv",
-   "description": "Data room features each vendor states on its own website, from a fixed list of 21 checked for every vendor (2026-09-21): one row per feature a vendor states, with the vendor's own words and the page. A feature absent for a vendor means its pages checked did not state it, not that the product lacks it.",
-   "rows": 360,
+   "description": "Data room features each vendor states on its own website, from a fixed list of 21 checked for every vendor: one row per feature a vendor states, with the vendor's own words, the page and the date it was last checked. A feature absent for a vendor means its pages checked did not state it, not that the product lacks it.",
+   "rows": 359,
    "sources": [
     {
      "title": "Deal Cost Index",
-     "path": "https://dealcostindex.com/"
+     "path": "https://dealcostindex.com/vdr-features.html"
     }
    ],
    "schema": {
@@ -1025,7 +1037,7 @@
    "path": "data/vdr_scenarios.csv",
    "format": "csv",
    "mediatype": "text/csv",
-   "description": "Fixed data room budget examples and use-case rooms computed with the site's pricing rules (data version 2026.12.3): inputs, plan chosen, billed months, units, totals, conversion rate, limits not checked and source.",
+   "description": "Fixed data room budget examples and use-case rooms computed with the site's pricing rules (data version 2026.12.8): inputs, plan chosen, billed months, units, totals, conversion rate, limits not checked and source.",
    "rows": 1400,
    "sources": [
     {
@@ -1163,12 +1175,12 @@
    "path": "data/ma_engagement_terms.csv",
    "format": "csv",
    "mediatype": "text/csv",
-   "description": "How often a US merger proxy or tender-offer statement mentions each term of the financial advisor's engagement, over 660 filings read from EDGAR. A share is a share of filings whose text contains that language; a proxy summarises the engagement letter rather than reproducing it, so a term that is not mentioned is not a term that does not exist. Selectors: tools/research/fetch_engagement_terms.py.",
+   "description": "How often a US merger proxy or Schedule 14D-9 statement mentions each term of the financial advisor's engagement, over 626 filings read in full from EDGAR. A share is a share of filings whose text states that term about a financial advisor; a term a filing does not mention may still exist. Counted by tools/research/count_engagement_terms.py; the counting rules were revised in December 2026.",
    "rows": 10,
    "sources": [
     {
      "title": "Deal Cost Index",
-     "path": "https://dealcostindex.com/"
+     "path": "https://dealcostindex.com/ma-engagement-terms.html"
     }
    ],
    "schema": {

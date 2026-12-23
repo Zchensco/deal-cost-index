@@ -16,7 +16,6 @@ Ansarada,full_text_search,stated,Everyone in the Room can search for phrases or 
 Ansarada,ai_features,stated,Ask AiDA - Your AI Assistant,https://www.ansarada.com,,2026-10-29
 Ansarada,custom_branding,stated,"You're able to customize your deal room by changing the room's name, URL, or adding your own logo.",https://help.ansarada.com/en/articles/2604228-customize-your-deal-room,,2026-10-29
 Ansarada,data_residency,stated,"Ansarada offers a choice of data storage locations for documents at rest, with specific regions listed in its support documentation.",https://www.ansarada.com/data-room,,2026-10-29
-Ansarada,public_api,stated,Articles related to each of our Partners and API integrations,https://help.ansarada.com/en/,,2026-10-29
 Brainloop,dynamic_watermark,stated,Personalised watermarks are generated automatically,https://brainloop.com/en/solutions/brainloop-dealroom,,2026-10-29
 Brainloop,granular_permissions,stated,Granular permissions management,https://brainloop.com/en/solutions/brainloop-dealroom,,2026-10-29
 Brainloop,nda_gate,stated,Acceptance of terms of use is a precondition to be granted access,https://brainloop.com/en/solutions/brainloop-dealroom,,2026-10-29
@@ -255,15 +254,15 @@ Intralinks,bulk_upload,stated,"To quickly add folders and the documents and subf
 Intralinks,auto_index,stated,Indexing assigns numbers to folders and their contents,https://support.intralinks.com/hc/en-us/articles/9379701876891-Folder-and-document-indexing-VDRPro,help: available 'If indexing is allowed on your VDR',2026-10-29
 Intralinks,ai_features,stated,"Link, our AI assistant, streamlines document analysis and simplifies buyer Q&A to dramatically accelerate diligence timelines.",https://www.intralinks.com/products/dealcentre/diligence,DealCentre AI,2026-10-01
 Intralinks,public_api,stated,"Intralinks RESTful Application Programming Interfaces (APIs) provide access, control and integration with Intralinks core platform services.",https://support.intralinks.com/hc/en-us/articles/16949786103963-Getting-access-to-Intralinks-APIs-VDRPro-VIA-Pro-FundCentre-Reporting,access by request via the API Request Questionnaire,2026-10-29
-Mage,dynamic_watermark,stated,"Stamp each page with the viewer's email, IP, and time.",https://www.magelegal.com/dataroom,,2026-10-29
-Mage,granular_permissions,stated,"Invite investors, advisors, and counsel with personalized links scoped to the room, a folder, or a single document.",https://www.magelegal.com/dataroom,,2026-10-29
-Mage,nda_gate,stated,Click-through agreement before any document opens.,https://www.magelegal.com/dataroom,,2026-10-29
-Mage,page_analytics,stated,"Engagement, for your eyes only: who opened the room, which documents they read, and how far they got.",https://www.magelegal.com/dataroom,,2026-10-29
-Mage,audit_trail,stated,a signed PDF in the audit trail,https://www.magelegal.com/dataroom,,2026-10-29
-Mage,bulk_upload,stated,"drag in files and folders, drop a zip, sync your cloud drive, or let your AI agent push them.",https://www.magelegal.com/dataroom,,2026-10-29
-Mage,auto_index,stated,"numbered automatically, exported to XLSX",https://www.magelegal.com/dataroom,,2026-10-29
-Mage,ai_features,stated,AI-Powered Transactional Diligence,https://www.magelegal.com,,2026-10-29
-Mage,public_api,stated,"Push documents with the Mage command-line tool or the API, or hand the command to your AI agent.",https://www.magelegal.com/dataroom,,2026-10-29
+Mage,dynamic_watermark,stated,"A share link can ask a guest to accept a confidentiality agreement first, and can stamp each page with the guest's email and the time.",https://www.magelegal.com/security,,2026-12-23
+Mage,view_only,stated,A link is view only until you turn on download.,https://www.magelegal.com/dataroom,,2026-12-23
+Mage,granular_permissions,stated,"You can limit a person to the data room, with view or edit access to all of it or chosen folders.",https://www.magelegal.com/security,,2026-12-23
+Mage,nda_gate,stated,They accept the Confidentiality Agreement first.,https://www.magelegal.com/dataroom,,2026-12-23
+Mage,access_expiry_revoke,stated,"A link stops opening on the end date you set, or when you turn it off.",https://www.magelegal.com/security,,2026-12-23
+Mage,audit_trail,stated,Every download lands on the room's audit trail.,https://www.magelegal.com/docs/mcp,,2026-12-23
+Mage,bulk_upload,stated,"drag in files and folders, drop a zip, sync your cloud drive, or let your AI agent push them.",https://www.magelegal.com/dataroom,,2026-12-23
+Mage,auto_index,stated,"numbered automatically, exported to XLSX",https://www.magelegal.com/dataroom,,2026-12-23
+Mage,ai_features,stated,Chat questions answered from the documents in the room,https://www.magelegal.com/dataroom,,2026-12-23
 Papermark,dynamic_watermark,stated,Dynamic watermark,https://www.papermark.com/pricing,"Data Rooms plan (listed under 'Everything in Business, plus:')",2026-10-29
 Papermark,view_only,stated,Allow viewing only or enable downloads based on your requirements.,https://www.papermark.com/security,,2026-10-29
 Papermark,granular_permissions,stated,Granular file level permissions,https://www.papermark.com/pricing,Data Rooms plan,2026-10-29
