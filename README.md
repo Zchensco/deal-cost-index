@@ -8,7 +8,9 @@ size_categories: [10K<n<100K]
 
 # Deal Cost Index: professional fees on US transactions
 
-Archived on Zenodo, all versions: https://doi.org/10.5281/zenodo.25144020.
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25639545.svg)](https://doi.org/10.5281/zenodo.25639545)
+
+Archived on Zenodo: https://doi.org/10.5281/zenodo.25639545 (all versions: https://doi.org/10.5281/zenodo.25144020).
 
 Professional fees for financial advisors, fairness opinions, underwriters, auditors, law firms, placement agents, restructuring professionals and virtual data rooms, taken or computed from SEC and court filings, published surveys and vendor price lists. Each row for a filing, court case, survey or vendor links to its source; the placement-fee files are computed from the SEC's Form D data sets and carry no link per row. The subject is professional fees, not purchase prices, valuation multiples or financing costs.
 
