@@ -1,7 +1,7 @@
 {
  "name": "deal-cost-index",
  "title": "Deal Cost Index: professional fees on US transactions",
- "version": "2026.12.9",
+ "version": "2026.12.10",
  "description": "Professional fees for financial advisors, fairness opinions, underwriters, auditors, law firms, placement agents, restructuring professionals and virtual data rooms, taken or computed from SEC and court filings, published surveys and vendor price lists. Each row for a filing, court case, survey or vendor links to its source; the placement-fee files are computed from the SEC's Form D data sets and carry no link per row. The subject is professional fees, not purchase prices, valuation multiples or financing costs.",
  "homepage": "https://dealcostindex.com/",
  "licenses": [
@@ -18,7 +18,7 @@
    "path": "https://dealcostindex.com/"
   }
  ],
- "created": "2026-12-24",
+ "created": "2026-12-25",
  "resources": [
   {
    "name": "ma_advisor_fees",
@@ -694,7 +694,7 @@
    "format": "csv",
    "mediatype": "text/csv",
    "description": "Virtual data room vendors: self-description, pricing-page state, pricing unit, security certifications each vendor states, ownership, founding, HQ, profile links, the use cases and customers each vendor states, and four buyer-fit facts. Most come from each vendor's own site; ownership and HQ can also come from filings, announcements or third-party profiles (use-case, customer and buyer-fit fields last read on the date in fit_checked, situations on the date in situations_checked; pricing-page state as last read successfully between 2026-10-01 and 2026-12-23).",
-   "rows": 25,
+   "rows": 23,
    "sources": [
     {
      "title": "Deal Cost Index",
@@ -926,7 +926,7 @@
    "format": "csv",
    "mediatype": "text/csv",
    "description": "What each data room vendor's own site states about pricing: disclosure state, pages checked, date of the last successful check, and any third-party estimate kept for quote-only vendors with its source.",
-   "rows": 25,
+   "rows": 23,
    "sources": [
     {
      "title": "Deal Cost Index",
@@ -992,7 +992,7 @@
    "format": "csv",
    "mediatype": "text/csv",
    "description": "Data room features each vendor states on its own website or help center, from a fixed list of 21 checked for every vendor (on December 24, 2026): one row per feature a vendor states, with the vendor's own words and the page. A feature absent for a vendor means its pages checked did not state it, not that the product lacks it.",
-   "rows": 373,
+   "rows": 360,
    "sources": [
     {
      "title": "Deal Cost Index",
@@ -1037,8 +1037,8 @@
    "path": "data/vdr_scenarios.csv",
    "format": "csv",
    "mediatype": "text/csv",
-   "description": "Fixed data room budget examples and use-case rooms computed with the site's pricing rules (data version 2026.12.9): inputs, plan chosen, billed months, units, totals, conversion rate, limits not checked and source.",
-   "rows": 1400,
+   "description": "Fixed data room budget examples and use-case rooms computed with the site's pricing rules (data version 2026.12.10): inputs, plan chosen, billed months, units, totals, conversion rate, limits not checked and source.",
+   "rows": 1288,
    "sources": [
     {
      "title": "Deal Cost Index",

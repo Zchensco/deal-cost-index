@@ -1,12 +1,10 @@
 vendor,site_price_state,pricing_url,last_verified,access_note,observed,estimate_unit,estimate_low,estimate_high,estimate_currency,estimate_conditions,estimate_sources
 Ansarada,published_numeric,https://www.ansarada.com/article/pricing-guide,2026-10-29,"Prices from the vendor’s pricing guide dated 2026-05-07. The guide says a 12-month term can reduce the monthly rate by 50%; its own table shows 30–53% depending on storage, and the table is used.",,,,,,,
-Brainloop,not_found_on_checked_pages,https://www.brainloop.com/en/ (redirects to https://brainloop.com/en/),2026-10-29,,,,,,,,
 CapLinked,published_numeric,https://www.caplinked.com/pricing/,2026-12-23,,,,,,,,
 Clinked,published_numeric,https://www.clinked.com/pricing,2026-10-29,,,,,,,,
 Datasite,quote_required,https://www.datasite.com/,2026-10-29,,,,,,,,
 DFIN Venue,quote_required,https://www.dfinsolutions.com/products/venue,2026-10-29,,,,,,,,
 Digify,published_numeric,https://digify.com/pricing,2026-12-23,,,,,,,,
-Diligent,quote_required,https://www.diligent.com/solutions/transaction-readiness,2026-10-29,,,,,,,,
 Dillien,published_numeric,https://dillien.com/pricing,2026-12-23,,,,,,,,
 DocSend,published_numeric,https://www.docsend.com/pricing/,2026-10-01,"Storage limit from DocSend's help page on upload limits, read December 23, 2026: 50 GB per user on Advanced Data Rooms (help.dropbox.com/create-upload/dropbox-docsend-file-upload-limitations).",,,,,,,
 Drooms,published_numeric,https://drooms.com/en/pricing/ (redirects to https://drooms.com/pricing/),2026-10-29,,,,,,,,

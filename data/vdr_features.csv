@@ -16,13 +16,6 @@ Ansarada,full_text_search,stated,Everyone in the Room can search for phrases or 
 Ansarada,ai_features,stated,Ask AiDA - Your AI Assistant,https://www.ansarada.com,,2026-12-24
 Ansarada,custom_branding,stated,"You're able to customize your deal room by changing the room's name, URL, or adding your own logo.",https://help.ansarada.com/en/articles/2604228-customize-your-deal-room,,2026-12-24
 Ansarada,data_residency,stated,"Ansarada offers a choice of data storage locations for documents at rest, with specific regions listed in its support documentation.",https://www.ansarada.com/data-room,,2026-12-24
-Brainloop,dynamic_watermark,stated,Personalised watermarks are generated automatically,https://brainloop.com/en/solutions/brainloop-dealroom/,,2026-12-24
-Brainloop,nda_gate,stated,Acceptance of terms of use is a precondition to be granted access,https://brainloop.com/en/solutions/brainloop-dealroom/,,2026-12-24
-Brainloop,access_expiry_revoke,stated,Time limit for access,https://brainloop.com/en/solutions/brainloop-dealroom/,,2026-12-24
-Brainloop,two_factor,stated,Two-factor authentication to prevent social engineering attacks,https://brainloop.com/en/it-security/,,2026-12-24
-Brainloop,qa_module,stated,"Integrated Q&A module for fast, structured responses to a wide range of questions",https://brainloop.com/en/solutions/brainloop-dealroom/,,2026-12-24
-Brainloop,audit_trail,stated,The virtual dataroom solution with a leading security architecture and a audit trail of all activities.,https://brainloop.com/en/solutions/brainloop-dealroom/,,2026-12-24
-Brainloop,auto_index,stated,Automatic indexing of dataroom content with easy adaptation of document structure,https://brainloop.com/en/solutions/brainloop-dealroom/,,2026-12-24
 CapLinked,dynamic_watermark,stated,CapLinked enables you to add dynamic watermarks displaying user information such as email and IP address on viewed or downloaded documents,https://www.caplinked.com/features/,,2026-12-24
 CapLinked,view_only,stated,"Open any file in the browser, and you decide who can print, download or share it.",https://www.caplinked.com/,,2026-12-24
 CapLinked,granular_permissions,stated,"Granular, role-based access by group, folder and file, so bidders, counsel and your team each see their own slice.",https://www.caplinked.com/,,2026-12-24
@@ -101,12 +94,6 @@ Digify,custom_branding,stated,Your logo & branding,https://digify.com/features.h
 Digify,spreadsheet_view,stated,"Edit Word, Excel, and PowerPoint directly in Digify with version history and access controls intact.",https://digify.com/features.html,,2026-12-24
 Digify,data_residency,stated,"Store your files in the region that suits your compliance needs. US, EU, Canada, Australia, UAE, Indonesia, India, Singapore, London and Ireland are available.",https://digify.com/features.html,,2026-12-24
 Digify,public_api,stated,"Connect 8,000+ apps via Zapier or use our API",https://digify.com,,2026-12-24
-Diligent (Data Rooms / Boards),dynamic_watermark,stated,protect your content with user-based watermarking through the flexible administration features.,https://www.diligent.com/lp/board-management-software-security,stated for Diligent Boards,2026-12-24
-Diligent (Data Rooms / Boards),sso,stated,Configure SSO (Single-Sign On) via SAML 2.0,https://www.diligent.com/trust,stated for the Diligent One Platform,2026-12-24
-Diligent (Data Rooms / Boards),audit_trail,stated,Maintain defensible records with version control and immutable audit trails at every step.,https://www.diligent.com/solutions/board-admin,stated for Diligent's board software,2026-12-24
-Diligent (Data Rooms / Boards),ai_features,stated,"Automate meeting prep, summarize results, ask questions, get cited answers, and protect sensitive data with Diligent Boards and GovernAI",https://www.diligent.com/products/boards,stated for Diligent Boards,2026-12-24
-Diligent (Data Rooms / Boards),esignature,stated,Vote securely with e-signature and audit logs.,https://www.diligent.com/products/boards,stated for Diligent Boards,2026-12-24
-Diligent (Data Rooms / Boards),data_residency,stated,"You may choose an alternative storage region to suit your physical, legal, security, or performance needs.",https://www.diligent.com/trust,stated for the Diligent One Platform,2026-12-24
 Dillien,view_only,stated,"What can be restricted View, download, manage items, Q&A, read findings, write findings",https://dillien.com/data-room/features,,2026-12-24
 Dillien,granular_permissions,stated,"Restrict per file, per folder, per request, per party or per person.",https://dillien.com/data-room/features,,2026-12-24
 Dillien,access_expiry_revoke,stated,This enables greater flexibility by allowing read access to be granted or revoked at any depth within the folder structure.,https://dillien.com/articles/product-updates/product-update-17-12-25,,2026-12-24

@@ -8,14 +8,12 @@ size_categories: [10K<n<100K]
 
 # Deal Cost Index: professional fees on US transactions
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25639545.svg)](https://doi.org/10.5281/zenodo.25639545)
-
-Archived on Zenodo: https://doi.org/10.5281/zenodo.25639545 (all versions: https://doi.org/10.5281/zenodo.25144020).
+Archived on Zenodo, all versions: https://doi.org/10.5281/zenodo.25144020.
 
 Professional fees for financial advisors, fairness opinions, underwriters, auditors, law firms, placement agents, restructuring professionals and virtual data rooms, taken or computed from SEC and court filings, published surveys and vendor price lists. Each row for a filing, court case, survey or vendor links to its source; the placement-fee files are computed from the SEC's Form D data sets and carry no link per row. The subject is professional fees, not purchase prices, valuation multiples or financing costs.
 
 - Website and method: https://dealcostindex.com/ · https://dealcostindex.com/methodology.html
-- Data version: **2026.12.9**, dated 2026-12-24. The site keeps the same files; its list is https://dealcostindex.com/data/export/releases/2026.12.9/manifest.json
+- Data version: **2026.12.10**, dated 2026-12-25. The site keeps the same files; its list is https://dealcostindex.com/data/export/releases/2026.12.10/manifest.json
 - What each version changed, corrections included: https://dealcostindex.com/methodology.html
 - Licence: CC BY 4.0. The licence covers the compilation only; the source documents cited in the rows stay subject to their own terms.
 
@@ -33,16 +31,16 @@ Professional fees for financial advisors, fairness opinions, underwriters, audit
 | [`chapter11_retention_terms.csv`](data/chapter11_retention_terms.csv) | 96 | Retention terms of debtor professionals in US Chapter 11 cases filed 2023–2026, from court filings. | [restructuring-fees.html](https://dealcostindex.com/restructuring-fees.html) |
 | [`benchmarks.csv`](data/benchmarks.csv) | 152 | Published survey, market-report and firm-price benchmarks for deal costs not disclosed in filings. | [diligence-insurance.html](https://dealcostindex.com/diligence-insurance.html) |
 | [`advisor_tier_lists.csv`](data/advisor_tier_lists.csv) | 639 | Public lists used to group investment banks, law firms and audit firms into tiers. | [providers.html](https://dealcostindex.com/providers.html) |
-| [`data_room_vendors.csv`](data/data_room_vendors.csv) | 25 | Virtual data room vendors: self-description, pricing-page state, pricing unit, security certifications each vendor states, ownership, founding, HQ, profile links, the use cases and customers each vendor states, and four buyer-fit facts. Most come from each vendor's own site; ownership and HQ can also come from filings, announcements or third-party profiles (use-case, customer and buyer-fit fields last read on the date in fit_checked, situations on the date in situations_checked; pricing-page state as last read successfully between 2026-10-01 and 2026-12-23). | [vdr.html](https://dealcostindex.com/vdr.html) |
+| [`data_room_vendors.csv`](data/data_room_vendors.csv) | 23 | Virtual data room vendors: self-description, pricing-page state, pricing unit, security certifications each vendor states, ownership, founding, HQ, profile links, the use cases and customers each vendor states, and four buyer-fit facts. Most come from each vendor's own site; ownership and HQ can also come from filings, announcements or third-party profiles (use-case, customer and buyer-fit fields last read on the date in fit_checked, situations on the date in situations_checked; pricing-page state as last read successfully between 2026-10-01 and 2026-12-23). | [vdr.html](https://dealcostindex.com/vdr.html) |
 | [`vdr_plans.csv`](data/vdr_plans.csv) | 166 | Data room plans each vendor lists on its own site: price, currency, billing, billable unit, seat and storage caps, published extras and the page each comes from. | [vdr.html](https://dealcostindex.com/vdr.html) |
-| [`vdr_observations.csv`](data/vdr_observations.csv) | 25 | What each data room vendor's own site states about pricing: disclosure state, pages checked, date of the last successful check, and any third-party estimate kept for quote-only vendors with its source. | [vdr.html](https://dealcostindex.com/vdr.html) |
-| [`vdr_features.csv`](data/vdr_features.csv) | 373 | Data room features each vendor states on its own website or help center, from a fixed list of 21 checked for every vendor (on December 24, 2026): one row per feature a vendor states, with the vendor's own words and the page. A feature absent for a vendor means its pages checked did not state it, not that the product lacks it. | [vdr-features.html](https://dealcostindex.com/vdr-features.html) |
-| [`vdr_scenarios.csv`](data/vdr_scenarios.csv) | 1,400 | Fixed data room budget examples and use-case rooms computed with the site's pricing rules (data version 2026.12.9): inputs, plan chosen, billed months, units, totals, conversion rate, limits not checked and source. | [vdr.html](https://dealcostindex.com/vdr.html) |
+| [`vdr_observations.csv`](data/vdr_observations.csv) | 23 | What each data room vendor's own site states about pricing: disclosure state, pages checked, date of the last successful check, and any third-party estimate kept for quote-only vendors with its source. | [vdr.html](https://dealcostindex.com/vdr.html) |
+| [`vdr_features.csv`](data/vdr_features.csv) | 360 | Data room features each vendor states on its own website or help center, from a fixed list of 21 checked for every vendor (on December 24, 2026): one row per feature a vendor states, with the vendor's own words and the page. A feature absent for a vendor means its pages checked did not state it, not that the product lacks it. | [vdr-features.html](https://dealcostindex.com/vdr-features.html) |
+| [`vdr_scenarios.csv`](data/vdr_scenarios.csv) | 1,288 | Fixed data room budget examples and use-case rooms computed with the site's pricing rules (data version 2026.12.10): inputs, plan chosen, billed months, units, totals, conversion rate, limits not checked and source. | [vdr.html](https://dealcostindex.com/vdr.html) |
 | [`ma_engagement_terms.csv`](data/ma_engagement_terms.csv) | 10 | How often a US merger proxy or Schedule 14D-9 statement mentions each term of the financial advisor's engagement, over 626 filings read in full from EDGAR. A share is a share of filings whose text states that term about a financial advisor; a term a filing does not mention may still exist. Counted by tools/research/count_engagement_terms.py; the counting rules were revised in December 2026. | [ma-engagement-terms.html](https://dealcostindex.com/ma-engagement-terms.html) |
 
 ## Cite
 
-Deal Cost Index, `<file name>`, data version 2026.12.9, CC BY 4.0, https://dealcostindex.com/
+Deal Cost Index, `<file name>`, data version 2026.12.10, CC BY 4.0, https://dealcostindex.com/
 
 ## Limits
 
